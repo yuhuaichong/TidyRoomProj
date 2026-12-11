@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "coins": "1 000",
+      "displayPrice": "US$1.99",
+      "productId": "tidyroom.coinoffer1",
+      "coinAmount": 1000
+    },
+    {
+      "coins": "5 000",
+      "displayPrice": "US$7.99",
+      "productId": "tidyroom.coinoffer2",
+      "coinAmount": 5000
+    },
+    {
+      "coins": "10 000",
+      "displayPrice": "US$14.99",
+      "productId": "tidyroom.coinoffer3",
+      "coinAmount": 10000
+    },
+    {
+      "coins": "25 000",
+      "displayPrice": "US$29.99",
+      "productId": "tidyroom.coinoffer4",
+      "coinAmount": 25000
+    },
+    {
+      "coins": "50 000",
+      "displayPrice": "US$59.99",
+      "productId": "tidyroom.coinoffer5",
+      "coinAmount": 50000
+    },
+    {
+      "coins": "100 000",
+      "displayPrice": "US$99.99",
+      "productId": "tidyroom.coinoffer6",
+      "coinAmount": 100000
+    }
+  ]
+}

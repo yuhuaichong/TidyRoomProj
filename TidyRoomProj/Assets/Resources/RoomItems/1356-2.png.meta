@@ -1,0 +1,181 @@
+fileFormatVersion: 2
+guid: 08a63bc3f77f6654b8e499c219e67beb
+timeCreated: 1796184545
+licenseType: Free
+TextureImporter:
+  serializedVersion: 13
+  internalIDToNameTable: []
+  externalObjects: {}
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 50
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 312
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 0
+  flipbookColumns: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline:
+    - - {x: -123.00001, y: -117}
+      - {x: -123.00001, y: 117}
+      - {x: 123.00001, y: 117}
+      - {x: 123.00001, y: -117}
+    customData:
+    physicsShape:
+    - - {x: 122, y: -62}
+      - {x: 122, y: -51}
+      - {x: 120, y: -45}
+      - {x: 102, y: -32}
+      - {x: 53, y: 9}
+      - {x: 70, y: 22.000002}
+      - {x: 75, y: 39}
+      - {x: 72, y: 47}
+      - {x: 66, y: 55}
+      - {x: 46, y: 56}
+      - {x: 24, y: 42.000004}
+      - {x: 24, y: 55}
+      - {x: 19, y: 68}
+      - {x: 10.000001, y: 75}
+      - {x: -4, y: 82}
+      - {x: -7, y: 91}
+      - {x: -24, y: 114}
+      - {x: -30, y: 116}
+      - {x: -42.000004, y: 116}
+      - {x: -54, y: 102}
+      - {x: -62, y: 80.00001}
+      - {x: -74, y: 78}
+      - {x: -87, y: 80.00001}
+      - {x: -107.00001, y: 80.00001}
+      - {x: -117, y: 77}
+      - {x: -122, y: 71}
+      - {x: -122, y: 59}
+      - {x: -121, y: 52}
+      - {x: -107.00001, y: 29}
+      - {x: -95, y: 10.000001}
+      - {x: -88.00001, y: 4}
+      - {x: -103.00001, y: -8}
+      - {x: -114, y: -22.000002}
+      - {x: -114, y: -32}
+      - {x: -103.00001, y: -47}
+      - {x: -95, y: -46}
+      - {x: -79, y: -46}
+      - {x: -60, y: -39}
+      - {x: -51, y: -49}
+      - {x: -28, y: -78}
+      - {x: 4, y: -114}
+      - {x: 8, y: -116}
+      - {x: 24, y: -116}
+      - {x: 56, y: -102}
+      - {x: 99.00001, y: -82}
+      - {x: 113, y: -75}
+    bones: []
+    spriteID: 01f9fbf4bd354299a60abd2ea34230b6
+    internalID: 0
+    vertices:
+    - {x: -7.6293945E-06, y: 234}
+    - {x: 246, y: 234}
+    - {x: -7.6293945E-06, y: 0}
+    - {x: 246, y: 0}
+    indices: 000000000100000002000000020000000100000003000000
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName:
+  output:
+    textureImportInstructions:
+      compressedFormat: 0
+      uncompressedFormat: 0
+      desiredFormat: 0
+      usageMode: 0
+      colorSpace: 0
+      width: 0
+      height: 0
+      depth: 0
+      cubeIntermediateSize: 0
+      cubeMode: 0
+      cubeLayout: 0
+      compressionQuality: 0
+      vtOnly: 0
+    sourceTextureInformation:
+      width: 0
+      height: 0
+      doesTextureContainAlpha: 0
+      sourceWasHDR: 0
+    importInspectorWarnings:
+  pSDRemoveMatte: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

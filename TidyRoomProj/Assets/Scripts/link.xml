@@ -1,0 +1,5 @@
+<linker>
+  <assembly fullname="UnityEngine.SpriteMaskModule">
+    <type fullname="UnityEngine.SpriteMask" preserve="all" />
+  </assembly>
+</linker>

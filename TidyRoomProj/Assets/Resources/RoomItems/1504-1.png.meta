@@ -1,0 +1,165 @@
+fileFormatVersion: 2
+guid: e79e79ef45a154f48ad5a36d8a42826d
+timeCreated: 1796184665
+licenseType: Free
+TextureImporter:
+  serializedVersion: 13
+  internalIDToNameTable: []
+  externalObjects: {}
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 50
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 312
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 0
+  flipbookColumns: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline:
+    - - {x: -215.00002, y: -202}
+      - {x: -215.00002, y: 202}
+      - {x: 215.00002, y: 202}
+      - {x: 215.00002, y: -202}
+    customData:
+    physicsShape:
+    - - {x: -92, y: -110}
+      - {x: -71, y: -89}
+      - {x: -71, y: -88.00001}
+      - {x: -19, y: -37}
+      - {x: 67, y: 44.000004}
+      - {x: 118, y: 94}
+      - {x: 140, y: 115.00001}
+      - {x: 186, y: 159}
+      - {x: 188, y: 159}
+      - {x: 212, y: 180}
+      - {x: 215.00002, y: 187}
+      - {x: 215.00002, y: 193}
+      - {x: 210, y: 201}
+      - {x: 206.00002, y: 202}
+      - {x: 199.00002, y: 202}
+      - {x: 195, y: 200}
+      - {x: 148, y: 156}
+      - {x: 111.00001, y: 121}
+      - {x: 57, y: 73}
+      - {x: -50, y: -25}
+      - {x: -79, y: -51}
+      - {x: -98, y: -66}
+      - {x: -214.00002, y: -169}
+      - {x: -214.00002, y: -188}
+      - {x: -212, y: -192}
+      - {x: -201, y: -201}
+      - {x: -188, y: -201}
+      - {x: -183.00002, y: -198.00002}
+      - {x: -162, y: -178}
+      - {x: -128, y: -145}
+    bones: []
+    spriteID: 1c2776cb97124222885027111b4185cd
+    internalID: 0
+    vertices:
+    - {x: -1.5258789E-05, y: 404}
+    - {x: 430, y: 404}
+    - {x: -1.5258789E-05, y: 0}
+    - {x: 430, y: 0}
+    indices: 000000000100000002000000020000000100000003000000
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName:
+  output:
+    textureImportInstructions:
+      compressedFormat: 0
+      uncompressedFormat: 0
+      desiredFormat: 0
+      usageMode: 0
+      colorSpace: 0
+      width: 0
+      height: 0
+      depth: 0
+      cubeIntermediateSize: 0
+      cubeMode: 0
+      cubeLayout: 0
+      compressionQuality: 0
+      vtOnly: 0
+    sourceTextureInformation:
+      width: 0
+      height: 0
+      doesTextureContainAlpha: 0
+      sourceWasHDR: 0
+    importInspectorWarnings:
+  pSDRemoveMatte: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

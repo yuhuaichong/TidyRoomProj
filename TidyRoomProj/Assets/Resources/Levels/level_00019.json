@@ -1,0 +1,1954 @@
+{
+  "LevelNumber": 19,
+  "Title": "Blue dorm room",
+  "Background": "blue_dorm_room",
+  "TimeLimit": 345,
+  "Difficulty": 2,
+  "Orders": [
+    {
+      "Type": 36,
+      "Count": 5
+    },
+    {
+      "Type": 12,
+      "Count": 4
+    },
+    {
+      "Type": 30,
+      "Count": 5
+    },
+    {
+      "Type": 16,
+      "Count": 4
+    },
+    {
+      "Type": 47,
+      "Count": 4
+    },
+    {
+      "Type": 85,
+      "Count": 4
+    },
+    {
+      "Type": 4,
+      "Count": 3
+    },
+    {
+      "Type": 201,
+      "Count": 3
+    },
+    {
+      "Type": 29,
+      "Count": 4
+    },
+    {
+      "Type": 6,
+      "Count": 3
+    },
+    {
+      "Type": 64,
+      "Count": 4
+    },
+    {
+      "Type": 220,
+      "Count": 4
+    },
+    {
+      "Type": 57,
+      "Count": 4
+    },
+    {
+      "Type": 253,
+      "Count": 3
+    },
+    {
+      "Type": 203,
+      "Count": 5
+    },
+    {
+      "Type": 517,
+      "Count": 4
+    },
+    {
+      "Type": 202,
+      "Count": 4
+    },
+    {
+      "Type": 6,
+      "Count": 4
+    },
+    {
+      "Type": 71,
+      "Count": 4
+    },
+    {
+      "Type": 30,
+      "Count": 5
+    },
+    {
+      "Type": 222,
+      "Count": 3
+    },
+    {
+      "Type": 26,
+      "Count": 5
+    },
+    {
+      "Type": 85,
+      "Count": 3
+    },
+    {
+      "Type": 15,
+      "Count": 5
+    },
+    {
+      "Type": 87,
+      "Count": 4
+    },
+    {
+      "Type": 29,
+      "Count": 5
+    },
+    {
+      "Type": 1,
+      "Count": 4
+    },
+    {
+      "Type": 4,
+      "Count": 3
+    },
+    {
+      "Type": 39,
+      "Count": 5
+    },
+    {
+      "Type": 222,
+      "Count": 3
+    },
+    {
+      "Type": 62,
+      "Count": 5
+    },
+    {
+      "Type": 201,
+      "Count": 3
+    },
+    {
+      "Type": 516,
+      "Count": 4
+    },
+    {
+      "Type": 16,
+      "Count": 5
+    },
+    {
+      "Type": 204,
+      "Count": 4
+    },
+    {
+      "Type": 53,
+      "Count": 5
+    },
+    {
+      "Type": 111,
+      "Count": 5
+    },
+    {
+      "Type": 33,
+      "Count": 5
+    },
+    {
+      "Type": 36,
+      "Count": 4
+    },
+    {
+      "Type": 85,
+      "Count": 3
+    },
+    {
+      "Type": 12,
+      "Count": 4
+    },
+    {
+      "Type": 43,
+      "Count": 5
+    },
+    {
+      "Type": 77,
+      "Count": 4
+    },
+    {
+      "Type": 55,
+      "Count": 5
+    },
+    {
+      "Type": 47,
+      "Count": 5
+    },
+    {
+      "Type": 200,
+      "Count": 5
+    },
+    {
+      "Type": 18,
+      "Count": 4
+    }
+  ],
+  "Items": [
+    {
+      "Id": "85-1",
+      "Kind": "",
+      "X": 603,
+      "Y": -248,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "77-8",
+      "Kind": "",
+      "X": 330,
+      "Y": -118,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "12-3",
+      "Kind": "",
+      "X": 66,
+      "Y": 150,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "30-5",
+      "Kind": "",
+      "X": 153,
+      "Y": 137,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "111-3",
+      "Kind": "",
+      "X": 526,
+      "Y": -274,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "71-3",
+      "Kind": "",
+      "X": 625,
+      "Y": -169,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "57-6",
+      "Kind": "",
+      "X": 651,
+      "Y": -249,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "47-9",
+      "Kind": "",
+      "X": -235,
+      "Y": 124,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "43-2",
+      "Kind": "",
+      "X": -203,
+      "Y": 62,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "18-3",
+      "Kind": "",
+      "X": 5,
+      "Y": 21,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "53-1",
+      "Kind": "",
+      "X": 291,
+      "Y": -131,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "77-5",
+      "Kind": "",
+      "X": -212,
+      "Y": 116,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "53-10",
+      "Kind": "",
+      "X": -358,
+      "Y": -9,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "200-8",
+      "Kind": "",
+      "X": 1,
+      "Y": 211,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "47-2",
+      "Kind": "",
+      "X": -77,
+      "Y": 98,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "55-17",
+      "Kind": "",
+      "X": -42,
+      "Y": 45,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "16-15",
+      "Kind": "",
+      "X": 203,
+      "Y": -174,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "77-6",
+      "Kind": "",
+      "X": -78,
+      "Y": -17,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "201-4",
+      "Kind": "",
+      "X": -44,
+      "Y": -97,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "77-4",
+      "Kind": "",
+      "X": -144,
+      "Y": -73,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "36-5",
+      "Kind": "",
+      "X": -72,
+      "Y": -50,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "204-6",
+      "Kind": "",
+      "X": -183,
+      "Y": -158,
+      "ScaleX": 0.77,
+      "ScaleY": 0.77,
+      "Angle": 0
+    },
+    {
+      "Id": "29-4",
+      "Kind": "",
+      "X": -160,
+      "Y": -165,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "36-5",
+      "Kind": "",
+      "X": -200,
+      "Y": -14,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "222-5",
+      "Kind": "",
+      "X": 260,
+      "Y": -98,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "33-3",
+      "Kind": "",
+      "X": -26,
+      "Y": -317,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "111-5",
+      "Kind": "",
+      "X": 96,
+      "Y": -193,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "15-10",
+      "Kind": "",
+      "X": 118,
+      "Y": -210,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "18-1",
+      "Kind": "",
+      "X": -65,
+      "Y": -202,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "36-4",
+      "Kind": "",
+      "X": -3,
+      "Y": -262,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "53-9",
+      "Kind": "",
+      "X": -3,
+      "Y": -327,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "26-1",
+      "Kind": "",
+      "X": 97,
+      "Y": -213,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "18-2",
+      "Kind": "",
+      "X": -121,
+      "Y": -337,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "222-1",
+      "Kind": "",
+      "X": -96,
+      "Y": -352,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "43-4",
+      "Kind": "",
+      "X": -98,
+      "Y": -665,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "16-17",
+      "Kind": "",
+      "X": -66,
+      "Y": -630,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "85-9",
+      "Kind": "",
+      "X": -268,
+      "Y": -168,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "62-9",
+      "Kind": "",
+      "X": -103,
+      "Y": -266,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "200-7",
+      "Kind": "",
+      "X": -29,
+      "Y": -199,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "4-2",
+      "Kind": "",
+      "X": -110,
+      "Y": -252,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "26-4",
+      "Kind": "",
+      "X": 124,
+      "Y": -205,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "12-4",
+      "Kind": "",
+      "X": -230,
+      "Y": -337,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "222-4",
+      "Kind": "",
+      "X": 15,
+      "Y": -196,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "55-15",
+      "Kind": "",
+      "X": -452,
+      "Y": -130,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "516-4",
+      "Kind": "",
+      "X": -324,
+      "Y": -127,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "85-4",
+      "Kind": "",
+      "X": -200,
+      "Y": -82,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "30-5",
+      "Kind": "",
+      "X": -169,
+      "Y": -113,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "1-2",
+      "Kind": "",
+      "X": -69,
+      "Y": -378,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "29-2",
+      "Kind": "",
+      "X": -49,
+      "Y": -468,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "222-3",
+      "Kind": "",
+      "X": -189,
+      "Y": -325,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "1-7",
+      "Kind": "",
+      "X": -119,
+      "Y": -389,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "201-1",
+      "Kind": "",
+      "X": 290,
+      "Y": -247,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "39-2",
+      "Kind": "",
+      "X": -198,
+      "Y": -260,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "39-5",
+      "Kind": "",
+      "X": 27,
+      "Y": -64,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "47-1",
+      "Kind": "",
+      "X": -449,
+      "Y": -468,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "85-9",
+      "Kind": "",
+      "X": -525,
+      "Y": -416,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "62-6",
+      "Kind": "",
+      "X": -519,
+      "Y": -612,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "202-4",
+      "Kind": "",
+      "X": -528,
+      "Y": -526,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "516-2",
+      "Kind": "",
+      "X": -583,
+      "Y": 149,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "71-2",
+      "Kind": "",
+      "X": 430,
+      "Y": -107,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "516-2",
+      "Kind": "",
+      "X": 332,
+      "Y": 144,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "71-5",
+      "Kind": "",
+      "X": 58,
+      "Y": 46,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "15-15",
+      "Kind": "",
+      "X": -144,
+      "Y": 58,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "71-4",
+      "Kind": "",
+      "X": -154,
+      "Y": 142,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "6-3",
+      "Kind": "",
+      "X": 376,
+      "Y": -175,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "1-15",
+      "Kind": "",
+      "X": 17,
+      "Y": -200,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "30-6",
+      "Kind": "",
+      "X": -87,
+      "Y": -267,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "39-6",
+      "Kind": "",
+      "X": -48,
+      "Y": -191,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "33-1",
+      "Kind": "",
+      "X": -355,
+      "Y": -101,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "55-16",
+      "Kind": "",
+      "X": 316,
+      "Y": -410,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "43-5",
+      "Kind": "",
+      "X": 294,
+      "Y": -601,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "29-1",
+      "Kind": "",
+      "X": 311,
+      "Y": -323,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "200-6",
+      "Kind": "",
+      "X": 393,
+      "Y": -307,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "33-5",
+      "Kind": "",
+      "X": 474,
+      "Y": -300,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "33-4",
+      "Kind": "",
+      "X": 376,
+      "Y": -399,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 1
+    },
+    {
+      "Id": "6-2",
+      "Kind": "",
+      "X": 317,
+      "Y": -587,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "12-1",
+      "Kind": "",
+      "X": 158,
+      "Y": 249,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "18-4",
+      "Kind": "",
+      "X": 635,
+      "Y": -504,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "16-9",
+      "Kind": "",
+      "X": 267,
+      "Y": -648,
+      "ScaleX": -0.97,
+      "ScaleY": 0.97,
+      "Angle": 0
+    },
+    {
+      "Id": "39-3",
+      "Kind": "",
+      "X": 256,
+      "Y": -224,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "4-1",
+      "Kind": "",
+      "X": 290,
+      "Y": -265,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "64-7",
+      "Kind": "",
+      "X": -45,
+      "Y": -516,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "30-4",
+      "Kind": "",
+      "X": 397,
+      "Y": -680,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "6-3",
+      "Kind": "",
+      "X": 442,
+      "Y": -567,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "12-4",
+      "Kind": "",
+      "X": 527,
+      "Y": 191,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "12-2",
+      "Kind": "",
+      "X": 549,
+      "Y": -422,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "30-1",
+      "Kind": "",
+      "X": 170,
+      "Y": -351,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "55-2",
+      "Kind": "",
+      "X": -266,
+      "Y": 42,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "26-2",
+      "Kind": "",
+      "X": -279,
+      "Y": -21,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": -17
+    },
+    {
+      "Id": "202-2",
+      "Kind": "",
+      "X": 468,
+      "Y": -499,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "516-3",
+      "Kind": "",
+      "X": -138,
+      "Y": -319,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "16-3",
+      "Kind": "",
+      "X": -517,
+      "Y": -665,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "200-5",
+      "Kind": "",
+      "X": -579,
+      "Y": -190,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "55-1",
+      "Kind": "",
+      "X": -511,
+      "Y": -121,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "62-4",
+      "Kind": "",
+      "X": -514,
+      "Y": -115,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "87-5",
+      "Kind": "",
+      "X": 314,
+      "Y": -443,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 128
+    },
+    {
+      "Id": "36-2",
+      "Kind": "",
+      "X": -356,
+      "Y": -398,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "111-6",
+      "Kind": "",
+      "X": -373,
+      "Y": -327,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "39-4",
+      "Kind": "",
+      "X": -341,
+      "Y": -374,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "57-1",
+      "Kind": "",
+      "X": 464,
+      "Y": -640,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "64-6",
+      "Kind": "",
+      "X": 508,
+      "Y": -598,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "53-6",
+      "Kind": "",
+      "X": 593,
+      "Y": -340,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "29-2",
+      "Kind": "",
+      "X": -189,
+      "Y": -23,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "29-4",
+      "Kind": "",
+      "X": -127,
+      "Y": -630,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "517-1",
+      "Kind": "",
+      "X": -42,
+      "Y": -40,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "4-5",
+      "Kind": "",
+      "X": -23,
+      "Y": -1,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "47-4",
+      "Kind": "",
+      "X": -237,
+      "Y": -561,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "26-5",
+      "Kind": "",
+      "X": -204,
+      "Y": -551,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 10
+    },
+    {
+      "Id": "220-3",
+      "Kind": "",
+      "X": -359,
+      "Y": -538,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "517-3",
+      "Kind": "",
+      "X": -391,
+      "Y": -364,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "43-1",
+      "Kind": "",
+      "X": -282,
+      "Y": -595,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 16
+    },
+    {
+      "Id": "517-3",
+      "Kind": "",
+      "X": -587,
+      "Y": -535,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "204-3",
+      "Kind": "",
+      "X": 250,
+      "Y": -553,
+      "ScaleX": -0.81,
+      "ScaleY": 0.81,
+      "Angle": 0
+    },
+    {
+      "Id": "1-3",
+      "Kind": "",
+      "X": 299,
+      "Y": -502,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "29-3",
+      "Kind": "",
+      "X": 343,
+      "Y": -557,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "253-1",
+      "Kind": "",
+      "X": 252,
+      "Y": -223,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "201-3",
+      "Kind": "",
+      "X": 339,
+      "Y": -511,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "220-1",
+      "Kind": "",
+      "X": 336,
+      "Y": -579,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "64-5",
+      "Kind": "",
+      "X": 471,
+      "Y": -199,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "43-3",
+      "Kind": "",
+      "X": -575,
+      "Y": -413,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "12-2",
+      "Kind": "",
+      "X": 395,
+      "Y": -564,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "16-9",
+      "Kind": "",
+      "X": -39,
+      "Y": -669,
+      "ScaleX": 0.97,
+      "ScaleY": 0.97,
+      "Angle": 0
+    },
+    {
+      "Id": "6-3",
+      "Kind": "",
+      "X": 248,
+      "Y": -504,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "62-7",
+      "Kind": "",
+      "X": -409,
+      "Y": -12,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "85-4",
+      "Kind": "",
+      "X": -325,
+      "Y": -130,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "57-10",
+      "Kind": "",
+      "X": -339,
+      "Y": -45,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "62-8",
+      "Kind": "",
+      "X": -272,
+      "Y": -670,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "16-3",
+      "Kind": "",
+      "X": 134,
+      "Y": -118,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "222-2",
+      "Kind": "",
+      "X": -153,
+      "Y": -608,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "204-8",
+      "Kind": "",
+      "X": 236,
+      "Y": -673,
+      "ScaleX": 0.75,
+      "ScaleY": 0.75,
+      "Angle": 0
+    },
+    {
+      "Id": "204-3",
+      "Kind": "",
+      "X": 239,
+      "Y": -632,
+      "ScaleX": -0.81,
+      "ScaleY": 0.81,
+      "Angle": 0
+    },
+    {
+      "Id": "111-4",
+      "Kind": "",
+      "X": -366,
+      "Y": -225,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "220-4",
+      "Kind": "",
+      "X": -389,
+      "Y": -203,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "12-3",
+      "Kind": "",
+      "X": -497,
+      "Y": -208,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "111-2",
+      "Kind": "",
+      "X": -487,
+      "Y": -247,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "202-5",
+      "Kind": "",
+      "X": -409,
+      "Y": -307,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 84
+    },
+    {
+      "Id": "12-1",
+      "Kind": "",
+      "X": 172,
+      "Y": -253,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "203-3",
+      "Kind": "",
+      "X": 372,
+      "Y": -85,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "201-5",
+      "Kind": "",
+      "X": -170,
+      "Y": -48,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "29-1",
+      "Kind": "",
+      "X": 51,
+      "Y": -218,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "33-2",
+      "Kind": "",
+      "X": -433,
+      "Y": -419,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "53-10",
+      "Kind": "",
+      "X": 463,
+      "Y": -301,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "517-2",
+      "Kind": "",
+      "X": 504,
+      "Y": -256,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "47-4",
+      "Kind": "",
+      "X": 489,
+      "Y": -376,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "202-3",
+      "Kind": "",
+      "X": 526,
+      "Y": -426,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "203-5",
+      "Kind": "",
+      "X": -512,
+      "Y": -509,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "201-6",
+      "Kind": "",
+      "X": -489,
+      "Y": -81,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "57-4",
+      "Kind": "",
+      "X": 225,
+      "Y": -650,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "15-9",
+      "Kind": "",
+      "X": -576,
+      "Y": -248,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "87-7",
+      "Kind": "",
+      "X": 306,
+      "Y": -340,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "203-8",
+      "Kind": "",
+      "X": 291,
+      "Y": -408,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "4-4",
+      "Kind": "",
+      "X": -554,
+      "Y": -370,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "36-2",
+      "Kind": "",
+      "X": -581,
+      "Y": -699,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "15-11",
+      "Kind": "",
+      "X": 307,
+      "Y": -149,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "6-2",
+      "Kind": "",
+      "X": 304,
+      "Y": -173,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "29-3",
+      "Kind": "",
+      "X": 231,
+      "Y": -495,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "30-4",
+      "Kind": "",
+      "X": -115,
+      "Y": 56,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "47-2",
+      "Kind": "",
+      "X": -560,
+      "Y": -11,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "200-9",
+      "Kind": "",
+      "X": 109,
+      "Y": -666,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "85-3",
+      "Kind": "",
+      "X": 1,
+      "Y": -642,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "6-2",
+      "Kind": "",
+      "X": -15,
+      "Y": -607,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "222-6",
+      "Kind": "",
+      "X": -56,
+      "Y": -614,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 15
+    },
+    {
+      "Id": "85-10",
+      "Kind": "",
+      "X": -215,
+      "Y": 102,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "30-3",
+      "Kind": "",
+      "X": -223,
+      "Y": -540,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "29-1",
+      "Kind": "",
+      "X": -182,
+      "Y": -536,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "4-6",
+      "Kind": "",
+      "X": -278,
+      "Y": -7,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "4-3",
+      "Kind": "",
+      "X": -301,
+      "Y": -628,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "30-2",
+      "Kind": "",
+      "X": -243,
+      "Y": -666,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": -13
+    },
+    {
+      "Id": "26-6",
+      "Kind": "",
+      "X": 656,
+      "Y": -478,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "85-10",
+      "Kind": "",
+      "X": 438,
+      "Y": -231,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "64-9",
+      "Kind": "",
+      "X": 302,
+      "Y": -343,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "85-4",
+      "Kind": "",
+      "X": -93,
+      "Y": -663,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "47-11",
+      "Kind": "",
+      "X": 365,
+      "Y": -205,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "15-14",
+      "Kind": "",
+      "X": -559,
+      "Y": -328,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "16-14",
+      "Kind": "",
+      "X": 606,
+      "Y": -365,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "30-6",
+      "Kind": "",
+      "X": 223,
+      "Y": -619,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "220-2",
+      "Kind": "",
+      "X": 614,
+      "Y": -276,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "203-1",
+      "Kind": "",
+      "X": -591,
+      "Y": -396,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "203-7",
+      "Kind": "",
+      "X": 590,
+      "Y": -460,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "30-2",
+      "Kind": "",
+      "X": 538,
+      "Y": -435,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "87-3",
+      "Kind": "",
+      "X": 108,
+      "Y": -671,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 116
+    },
+    {
+      "Id": "6-3",
+      "Kind": "",
+      "X": 354,
+      "Y": -491,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "47-4",
+      "Kind": "",
+      "X": -357,
+      "Y": -285,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "36-6",
+      "Kind": "",
+      "X": -314,
+      "Y": -681,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "253-3",
+      "Kind": "",
+      "X": -378,
+      "Y": -495,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "201-2",
+      "Kind": "",
+      "X": 402,
+      "Y": -446,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "16-18",
+      "Kind": "",
+      "X": -188,
+      "Y": -142,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "85-4",
+      "Kind": "",
+      "X": 431,
+      "Y": -414,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "36-1",
+      "Kind": "",
+      "X": -482,
+      "Y": -591,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "47-1",
+      "Kind": "",
+      "X": 601,
+      "Y": -626,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "253-2",
+      "Kind": "",
+      "X": -399,
+      "Y": -664,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "16-10",
+      "Kind": "",
+      "X": -389,
+      "Y": -189,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "87-2",
+      "Kind": "",
+      "X": -642,
+      "Y": -495,
+      "ScaleX": -1,
+      "ScaleY": 1,
+      "Angle": 137
+    },
+    {
+      "Id": "36-3",
+      "Kind": "",
+      "X": -376,
+      "Y": -22,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    },
+    {
+      "Id": "36-3",
+      "Kind": "",
+      "X": -367,
+      "Y": -495,
+      "ScaleX": 1,
+      "ScaleY": 1,
+      "Angle": 0
+    }
+  ]
+}

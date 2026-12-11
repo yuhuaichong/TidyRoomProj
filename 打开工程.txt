@@ -1,0 +1,19 @@
+请在 Unity Hub 打开此目录：
+E:\LxHdProj\TidyRoom\TidyRoomProj
+
+使用 Unity 6000.3.15f1，入口场景 Assets/Scenes/TidyRoom.unity。
+点击 Play 运行。首次存档显示游戏条款与隐私须知，同意后进入第一关。
+
+恢复程度、验证证据与待办见：
+E:\LxHdProj\TidyRoom\Analysis\结果.md
+
+服务器接口与参数见 Analysis\服务器接口说明.md。
+广告和支付接口见 Analysis\广告与支付接口说明.md。
+
+Analysis\Export 是原始取证资料；日常编辑和运行使用 TidyRoomProj。
+阶段 APK 路径为 Analysis\Validation\Android\ServicesStage\Build\TidyRoomPreview.apk。
+该 APK 用于接口和 Android 系统行为验收，后续表现、资料、配置和存档逻辑以 Unity 验收为准；该阶段包未包含这些后续源文件修改，未重复打包。
+
+已完成恢复与约定颗粒度验收。最终结论见 Analysis/最终验收矩阵.md；恢复程度和验证边界见 Analysis/结果.md。最新Unity为0错误／0警告，本次继续阶段41组定点验收通过。
+
+历史阶段包与对应验收归档中的六个目录已迁到 F:\TidyRoomBuildCache\AndroidHistory，Analysis\Validation\Android 下的原路径由目录链接保留，哈希见 Analysis\Validation\archive-storage.json。可编辑工程及其运行资源完整保留于 E:\LxHdProj\TidyRoom\TidyRoomProj。

@@ -1,0 +1,185 @@
+{
+  "words": [
+    "LEVEL_FEEDBACK_WORD_CLEAN",
+    "LEVEL_FEEDBACK_WORD_WOW",
+    "LEVEL_FEEDBACK_WORD_GREAT",
+    "LEVEL_FEEDBACK_WORD_NEAT",
+    "LEVEL_FEEDBACK_WORD_AMAZING",
+    "LEVEL_FEEDBACK_WORD_COOL"
+  ],
+  "fireWords": [
+    "LEVEL_FEEDBACK_ON_FIRE",
+    "LEVEL_FEEDBACK_BURNING",
+    "LEVEL_FEEDBACK_BLAZING"
+  ],
+  "styles": [
+    {
+      "name": "Bango Pro SDF - Orange Gradient Outline",
+      "width": 0.16,
+      "dilate": 0.073,
+      "face": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "edge": {
+        "r": 0.23921569,
+        "g": 0.047058824,
+        "b": 0.003921569,
+        "a": 1.0
+      },
+      "underlay": true,
+      "underColor": {
+        "r": 0.28627452,
+        "g": 0.05490196,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "underOffsetX": 0.0,
+      "underOffsetY": -1.0,
+      "underDilate": 0.765,
+      "underSoftness": 0.131
+    },
+    {
+      "name": "Bango Pro SDF - Gold Gradient Outline",
+      "width": 0.16,
+      "dilate": 0.073,
+      "face": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "edge": {
+        "r": 0.688,
+        "g": 0.39592454,
+        "b": 0.077886775,
+        "a": 1.0
+      },
+      "underlay": true,
+      "underColor": {
+        "r": 0.48900002,
+        "g": 0.19779778,
+        "b": 0.005494381,
+        "a": 1.0
+      },
+      "underOffsetX": 0.0,
+      "underOffsetY": -1.0,
+      "underDilate": 0.765,
+      "underSoftness": 0.131
+    },
+    {
+      "name": "Bango Pro SDF - Light Blue Outline Bold",
+      "width": 0.22,
+      "dilate": 0.09,
+      "face": {
+        "r": 0.9764706,
+        "g": 0.9597311,
+        "b": 0.9178824,
+        "a": 1.0
+      },
+      "edge": {
+        "r": 0.003921569,
+        "g": 0.38039216,
+        "b": 0.6666667,
+        "a": 1.0
+      },
+      "underlay": true,
+      "underColor": {
+        "r": 0.0,
+        "g": 0.30588236,
+        "b": 0.5254902,
+        "a": 1.0
+      },
+      "underOffsetX": 0.0,
+      "underOffsetY": -1.0,
+      "underDilate": 1.0,
+      "underSoftness": 0.12
+    },
+    {
+      "name": "Bango Pro SDF - Pink Outline",
+      "width": 0.15,
+      "dilate": 0.0,
+      "face": {
+        "r": 0.9764706,
+        "g": 0.9597311,
+        "b": 0.9178824,
+        "a": 1.0
+      },
+      "edge": {
+        "r": 0.6117647,
+        "g": 0.09411765,
+        "b": 0.39607844,
+        "a": 1.0
+      },
+      "underlay": true,
+      "underColor": {
+        "r": 0.49411765,
+        "g": 0.05882353,
+        "b": 0.30980393,
+        "a": 1.0
+      },
+      "underOffsetX": 0.0,
+      "underOffsetY": -0.33,
+      "underDilate": 0.3,
+      "underSoftness": 0.0
+    },
+    {
+      "name": "Bango Pro SDF - Dark Green Outline 1",
+      "width": 0.15,
+      "dilate": 0.0,
+      "face": {
+        "r": 0.9764706,
+        "g": 0.9597311,
+        "b": 0.9178824,
+        "a": 1.0
+      },
+      "edge": {
+        "r": 0.08235294,
+        "g": 0.54901963,
+        "b": 0.05490196,
+        "a": 1.0
+      },
+      "underlay": true,
+      "underColor": {
+        "r": 0.05882353,
+        "g": 0.4,
+        "b": 0.039215688,
+        "a": 1.0
+      },
+      "underOffsetX": 0.0,
+      "underOffsetY": -0.33,
+      "underDilate": 0.3,
+      "underSoftness": 0.0
+    },
+    {
+      "name": "Bango Pro SDF - Purple Outline",
+      "width": 0.15,
+      "dilate": 0.0,
+      "face": {
+        "r": 0.9764706,
+        "g": 0.9597311,
+        "b": 0.9178824,
+        "a": 1.0
+      },
+      "edge": {
+        "r": 0.44108215,
+        "g": 0.15444002,
+        "b": 0.70199996,
+        "a": 1.0
+      },
+      "underlay": true,
+      "underColor": {
+        "r": 0.35968494,
+        "g": 0.19588822,
+        "b": 0.5849056,
+        "a": 1.0
+      },
+      "underOffsetX": 0.0,
+      "underOffsetY": -0.33,
+      "underDilate": 0.3,
+      "underSoftness": 0.0
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+fileFormatVersion: 2
+guid: 8da188b125944424d82dadf4ce181d33
+timeCreated: 1796184547
+licenseType: Free
+TextureImporter:
+  serializedVersion: 13
+  internalIDToNameTable: []
+  externalObjects: {}
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 50
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 312
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 0
+  flipbookColumns: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline:
+    - - {x: -198, y: -167}
+      - {x: -198, y: 167}
+      - {x: 198, y: 167}
+      - {x: 198, y: -167}
+    customData:
+    physicsShape:
+    - - {x: 20.000002, y: -119.00001}
+      - {x: 18, y: -114}
+      - {x: 37, y: -104}
+      - {x: 52, y: -94}
+      - {x: 52, y: -105}
+      - {x: 61, y: -118}
+      - {x: 75, y: -121}
+      - {x: 95, y: -121}
+      - {x: 102, y: -120}
+      - {x: 114, y: -112}
+      - {x: 121, y: -104}
+      - {x: 122, y: -100}
+      - {x: 123.00001, y: -80.00001}
+      - {x: 121, y: -56}
+      - {x: 127.00001, y: -38}
+      - {x: 151, y: -16}
+      - {x: 182, y: 20.000002}
+      - {x: 191.00002, y: 32}
+      - {x: 197, y: 49}
+      - {x: 197, y: 62}
+      - {x: 195, y: 68}
+      - {x: 188, y: 74}
+      - {x: 184, y: 75}
+      - {x: 154, y: 72}
+      - {x: 146, y: 64}
+      - {x: 141, y: 73}
+      - {x: 125, y: 77}
+      - {x: 112, y: 83}
+      - {x: 110, y: 90}
+      - {x: 99.00001, y: 98}
+      - {x: 93, y: 98}
+      - {x: 84.00001, y: 93}
+      - {x: 74, y: 82}
+      - {x: 62, y: 111.00001}
+      - {x: 58, y: 117}
+      - {x: 42.000004, y: 121}
+      - {x: 39, y: 152}
+      - {x: 30, y: 165}
+      - {x: 22.000002, y: 166}
+      - {x: 8, y: 166}
+      - {x: 4, y: 164}
+      - {x: -8, y: 149}
+      - {x: -8, y: 124}
+      - {x: -5.0000005, y: 107.00001}
+      - {x: -3, y: 94}
+      - {x: -10.000001, y: 98}
+      - {x: -19, y: 97}
+      - {x: -26, y: 89}
+      - {x: -41, y: 58}
+      - {x: -45, y: 52}
+      - {x: -42.000004, y: 70}
+      - {x: -49, y: 100}
+      - {x: -65, y: 119.00001}
+      - {x: -68, y: 125}
+      - {x: -70, y: 128}
+      - {x: -97, y: 142}
+      - {x: -106, y: 142}
+      - {x: -147, y: 133}
+      - {x: -151, y: 125}
+      - {x: -164, y: 116}
+      - {x: -170, y: 104}
+      - {x: -191.00002, y: 76}
+      - {x: -197, y: 56}
+      - {x: -197, y: 49}
+      - {x: -190, y: 28}
+      - {x: -177, y: 15}
+      - {x: -159, y: 9}
+      - {x: -139, y: 9}
+      - {x: -129, y: 5.0000005}
+      - {x: -133, y: -12}
+      - {x: -132, y: -17}
+      - {x: -133, y: -43}
+      - {x: -127.00001, y: -52}
+      - {x: -126, y: -95}
+      - {x: -119.00001, y: -101}
+      - {x: -122, y: -118}
+      - {x: -118, y: -127.00001}
+      - {x: -102, y: -137}
+      - {x: -89, y: -138}
+      - {x: -76, y: -138}
+      - {x: -61, y: -128}
+      - {x: -59, y: -121}
+      - {x: -58, y: -118}
+      - {x: -54, y: -128}
+      - {x: -55, y: -146}
+      - {x: -51, y: -156}
+      - {x: -40.000004, y: -164}
+      - {x: -30, y: -167.00002}
+      - {x: -13, y: -167.00002}
+      - {x: -3, y: -165}
+      - {x: 5.0000005, y: -160.00002}
+      - {x: 18, y: -148}
+      - {x: 17, y: -133}
+    - - {x: 16, y: 95}
+      - {x: 15, y: 99.00001}
+      - {x: 13, y: 108}
+      - {x: 11.000001, y: 119.00001}
+      - {x: 10.000001, y: 139}
+      - {x: 11.000001, y: 140}
+      - {x: 16, y: 148}
+      - {x: 21.000002, y: 140}
+      - {x: 22.000002, y: 138}
+      - {x: 21.000002, y: 122}
+      - {x: 16, y: 96}
+      - {x: 16, y: 89}
+      - {x: 17, y: 89}
+    bones: []
+    spriteID: ea474b73c7d2426ea8cd8f6dbf69d948
+    internalID: 0
+    vertices:
+    - {x: 0, y: 334}
+    - {x: 396, y: 334}
+    - {x: 0, y: 0}
+    - {x: 396, y: 0}
+    indices: 000000000100000002000000020000000100000003000000
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName:
+  output:
+    textureImportInstructions:
+      compressedFormat: 0
+      uncompressedFormat: 0
+      desiredFormat: 0
+      usageMode: 0
+      colorSpace: 0
+      width: 0
+      height: 0
+      depth: 0
+      cubeIntermediateSize: 0
+      cubeMode: 0
+      cubeLayout: 0
+      compressionQuality: 0
+      vtOnly: 0
+    sourceTextureInformation:
+      width: 0
+      height: 0
+      doesTextureContainAlpha: 0
+      sourceWasHDR: 0
+    importInspectorWarnings:
+  pSDRemoveMatte: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

@@ -1,0 +1,86 @@
+{
+  "hard": {
+    "name": "Bango Pro SDF - Purple Outline Bold",
+    "width": 0.22,
+    "dilate": 0.09,
+    "face": {
+      "r": 0.9764706,
+      "g": 0.9597311,
+      "b": 0.9178824,
+      "a": 1.0
+    },
+    "edge": {
+      "r": 0.3254902,
+      "g": 0.019607844,
+      "b": 0.6039216,
+      "a": 1.0
+    },
+    "underlay": true,
+    "underColor": {
+      "r": 0.23137255,
+      "g": 0.07450981,
+      "b": 0.44705883,
+      "a": 1.0
+    },
+    "underOffsetX": 0.0,
+    "underOffsetY": -1.0,
+    "underDilate": 0.96,
+    "underSoftness": 0.0
+  },
+  "superX": {
+    "name": "Bango Pro SDF - Red Gradient Outline Right",
+    "width": 0.16,
+    "dilate": 0.073,
+    "face": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "edge": {
+      "r": 0.48235294,
+      "g": 0.003921569,
+      "b": 0.015686275,
+      "a": 1.0
+    },
+    "underlay": true,
+    "underColor": {
+      "r": 0.4117647,
+      "g": 0.0,
+      "b": 0.015686275,
+      "a": 1.0
+    },
+    "underOffsetX": 0.265,
+    "underOffsetY": -0.192,
+    "underDilate": 0.427,
+    "underSoftness": 0.131
+  },
+  "superMultiplier": {
+    "name": "Bango Pro SDF - Red Gradient Outline 1",
+    "width": 0.16,
+    "dilate": 0.073,
+    "face": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "edge": {
+      "r": 0.48235294,
+      "g": 0.003921569,
+      "b": 0.015686275,
+      "a": 1.0
+    },
+    "underlay": true,
+    "underColor": {
+      "r": 0.4117647,
+      "g": 0.0,
+      "b": 0.015686275,
+      "a": 1.0
+    },
+    "underOffsetX": 0.0,
+    "underOffsetY": -0.43,
+    "underDilate": 0.427,
+    "underSoftness": 0.131
+  }
+}

@@ -1,0 +1,204 @@
+fileFormatVersion: 2
+guid: 9db49479a37ef7e43a2e1005379a32cd
+timeCreated: 1796184512
+licenseType: Free
+TextureImporter:
+  serializedVersion: 13
+  internalIDToNameTable: []
+  externalObjects: {}
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 50
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 312
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 0
+  flipbookColumns: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline:
+    - - {x: -106, y: -148}
+      - {x: -106, y: 148}
+      - {x: 106, y: 148}
+      - {x: 106, y: -148}
+    customData:
+    physicsShape:
+    - - {x: 58, y: -120}
+      - {x: 93, y: -108}
+      - {x: 105, y: -100}
+      - {x: 106, y: -95}
+      - {x: 106, y: 78}
+      - {x: 105, y: 85}
+      - {x: 101, y: 91}
+      - {x: 89, y: 99.00001}
+      - {x: 74, y: 113}
+      - {x: 67, y: 116}
+      - {x: 59, y: 140}
+      - {x: 49, y: 148}
+      - {x: 35, y: 148}
+      - {x: 16, y: 142}
+      - {x: -12, y: 134}
+      - {x: -42.000004, y: 123.00001}
+      - {x: -54, y: 119.00001}
+      - {x: -62, y: 114}
+      - {x: -68, y: 108}
+      - {x: -71, y: 101}
+      - {x: -73, y: 92}
+      - {x: -83, y: 81}
+      - {x: -96, y: 74}
+      - {x: -104, y: 65}
+      - {x: -105, y: 62}
+      - {x: -106, y: 53}
+      - {x: -106, y: -83}
+      - {x: -105, y: -107.00001}
+      - {x: -105, y: -111.00001}
+      - {x: -97, y: -122}
+      - {x: -70, y: -143}
+      - {x: -60, y: -148}
+      - {x: -44.000004, y: -148}
+      - {x: -28, y: -144}
+      - {x: 16, y: -131}
+      - {x: 37, y: -125}
+    - - {x: -23, y: 96}
+      - {x: -18, y: 101}
+      - {x: -11.000001, y: 105}
+      - {x: -9, y: 105}
+      - {x: -6, y: 107.00001}
+      - {x: -1, y: 108}
+      - {x: 2, y: 110}
+      - {x: 5.0000005, y: 110}
+      - {x: 11.000001, y: 113}
+      - {x: 13, y: 113}
+      - {x: 14, y: 114}
+      - {x: 16, y: 114}
+      - {x: 20.000002, y: 116}
+      - {x: 26, y: 117}
+      - {x: 26, y: 112}
+      - {x: 24, y: 110}
+      - {x: 17, y: 106}
+      - {x: 15, y: 106}
+      - {x: 14, y: 105}
+      - {x: 12, y: 105}
+      - {x: 11.000001, y: 104}
+      - {x: 9, y: 104}
+      - {x: 8, y: 103.00001}
+      - {x: 0, y: 101}
+      - {x: -8, y: 97}
+      - {x: -10.000001, y: 97}
+      - {x: -11.000001, y: 96}
+      - {x: -13, y: 96}
+      - {x: -14, y: 95}
+      - {x: -16, y: 95}
+      - {x: -19, y: 93}
+      - {x: -22.000002, y: 93}
+      - {x: -23, y: 92}
+    bones: []
+    spriteID: 70364b03577e471c87113c26cbc9bfdb
+    internalID: 0
+    vertices:
+    - {x: 0, y: 296}
+    - {x: 212, y: 296}
+    - {x: 0, y: 0}
+    - {x: 212, y: 0}
+    indices: 000000000100000002000000020000000100000003000000
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName:
+  output:
+    textureImportInstructions:
+      compressedFormat: 0
+      uncompressedFormat: 0
+      desiredFormat: 0
+      usageMode: 0
+      colorSpace: 0
+      width: 0
+      height: 0
+      depth: 0
+      cubeIntermediateSize: 0
+      cubeMode: 0
+      cubeLayout: 0
+      compressionQuality: 0
+      vtOnly: 0
+    sourceTextureInformation:
+      width: 0
+      height: 0
+      doesTextureContainAlpha: 0
+      sourceWasHDR: 0
+    importInspectorWarnings:
+  pSDRemoveMatte: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

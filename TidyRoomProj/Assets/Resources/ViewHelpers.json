@@ -1,0 +1,10 @@
+{
+  "CategoryTooltipScale": 0.5,
+  "CategoryTooltipMaxFontSize": 2.41,
+  "CategoryTooltipDuration": 1.5,
+  "ToastRaisedOffset": 0.31,
+  "ToastTooltipOffset": 0.074,
+  "ToastEgoOffset": -0.04,
+  "CategorySortingOrder": 220,
+  "InventoryHitSortingOrder": 1000
+}

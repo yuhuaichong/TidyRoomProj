@@ -1,0 +1,21 @@
+{
+  "protobufLicenseSource": "https://raw.githubusercontent.com/protocolbuffers/protobuf/4a2aef570deb2bfb8927426558701e8bfc26f2a4/LICENSE",
+  "runtimeDependencies": [
+    {
+      "package": "google.protobuf",
+      "version": "3.25.3",
+      "nugetUrl": "https://api.nuget.org/v3-flatcontainer/google.protobuf/3.25.3/google.protobuf.3.25.3.nupkg",
+      "packageSha256": "b86e34c43e90931a1339a4d87c101e54e20f137f2a95b09ad91c54cce1f41cb1",
+      "runtimeDll": "Google.Protobuf.dll",
+      "runtimeSha256": "6993ed65994db39340c1416c39cf210c2733a2f6c33f1b41f6dd7371a709a6c3"
+    },
+    {
+      "package": "system.runtime.compilerservices.unsafe",
+      "version": "4.5.3",
+      "nugetUrl": "https://api.nuget.org/v3-flatcontainer/system.runtime.compilerservices.unsafe/4.5.3/system.runtime.compilerservices.unsafe.4.5.3.nupkg",
+      "packageSha256": "96764c52a44ee1161151e48ef07489f72047a851cb55b99e9f01d6908536d1a9",
+      "runtimeDll": "System.Runtime.CompilerServices.Unsafe.dll",
+      "runtimeSha256": "bfc8f02a96934786ca5a0514a3b657021c12542e215e94b78fdcc74bfeffe3d3"
+    }
+  ]
+}

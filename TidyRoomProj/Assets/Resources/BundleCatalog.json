@@ -1,0 +1,58 @@
+{
+  "entries": [
+    {
+      "productId": "tidyroom.shopbundle0",
+      "displayPrice": "$6.99",
+      "nameKey": "SHOP_BUNDLE_0",
+      "coinAmount": 2000,
+      "boosterCount": 1,
+      "infiniteLivesMinutes": 15,
+      "noAds": true
+    },
+    {
+      "productId": "tidyroom.shopbundle1",
+      "displayPrice": "$9.99",
+      "nameKey": "SHOP_BUNDLE_1",
+      "coinAmount": 5000,
+      "boosterCount": 1,
+      "infiniteLivesMinutes": 60,
+      "noAds": true
+    },
+    {
+      "productId": "tidyroom.shopbundle2",
+      "displayPrice": "$19.99",
+      "nameKey": "SHOP_BUNDLE_2",
+      "coinAmount": 10000,
+      "boosterCount": 3,
+      "infiniteLivesMinutes": 180,
+      "noAds": true
+    },
+    {
+      "productId": "tidyroom.shopbundle3",
+      "displayPrice": "$39.99",
+      "nameKey": "SHOP_BUNDLE_3",
+      "coinAmount": 25000,
+      "boosterCount": 6,
+      "infiniteLivesMinutes": 360,
+      "noAds": true
+    },
+    {
+      "productId": "tidyroom.shopbundle4",
+      "displayPrice": "$79.99",
+      "nameKey": "SHOP_BUNDLE_4",
+      "coinAmount": 50000,
+      "boosterCount": 12,
+      "infiniteLivesMinutes": 720,
+      "noAds": true
+    },
+    {
+      "productId": "tidyroom.shopbundle5",
+      "displayPrice": "$99.99",
+      "nameKey": "SHOP_BUNDLE_5",
+      "coinAmount": 65000,
+      "boosterCount": 24,
+      "infiniteLivesMinutes": 1440,
+      "noAds": true
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "entries": [
+    {
+      "name": "AnnouncementDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "BasketUnlockDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "ChangeNameDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "EditProfileDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "EnterNamePopUp",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "ForceRestartDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "ForceUpdateDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "LevelLoseDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "LevelPauseDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "LevelQuitDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "LevelRestartDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "LevelTimeOutFailDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 1
+    },
+    {
+      "name": "LevelTrayFullFailDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 1
+    },
+    {
+      "name": "LevelWinDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "MoreLivesDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "NewLevelsAreAvailableDialog",
+      "root": "Root",
+      "shade": "",
+      "kind": 0
+    },
+    {
+      "name": "NewLevelsAreComingSoonDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "NoAdsOfferDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "NoNetworkDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "ProfileAreYouSureDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "ProfileNameChangeSuccessDialog",
+      "root": "Root",
+      "shade": "",
+      "kind": 0
+    },
+    {
+      "name": "PurchaseCanceledPopUp",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "PurchaseRestoredPopUp",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "PurchaseSuccessPopUp",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "ShopDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 2
+    },
+    {
+      "name": "TrayUnlockDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    },
+    {
+      "name": "UserDeletedDialog",
+      "root": "Root",
+      "shade": "Blackout",
+      "kind": 0
+    }
+  ]
+}
