@@ -9,6 +9,7 @@ namespace TidyRoom
     {
         public int level=1;
         public int sourceLevel;
+        public int activeOrderCount;
         public int[] basketOrders={0,1}, basketCounts={0,0};
         public int nextOrder=2;
         public int trayCapacity=5;
@@ -105,7 +106,9 @@ namespace TidyRoom
             if(candidate.trayCapacity<1||candidate.trayCapacity>7)return false;
             if(candidate.sourceLevel<0 || candidate.sourceLevel>200)return false;
             var data=RoomCatalog.Level(candidate.level,RoomLoopConfig.FromCache(RoomRemoteConfigStore.Load(candidate.server?.remoteConfigCache)),candidate.sourceLevel);
-            if(data==null||candidate.nextOrder<0||candidate.nextOrder>data.Orders.Length)return false;
+            if(data==null)return false;
+            PrepareSavedOrderSelection(candidate,data);
+            if(candidate.nextOrder<0||candidate.nextOrder>data.Orders.Length)return false;
             var collected=new HashSet<int>();
             foreach(int index in candidate.removed)
                 if(index<0||index>=data.Items.Length||!collected.Add(index))return false;
@@ -198,6 +201,7 @@ namespace TidyRoom
             pieces.Clear(); measured.Clear();ClearHint();idleSeconds=0;hintsUsed=0;
             level=LoadRoomLevel(number,saved?.sourceLevel??0);
             if(level==null) throw new InvalidOperationException("Missing level "+number);
+            if(saved!=null)PrepareSavedOrderSelection(saved,level);
             int coins=state!=null?state.coins:1000;
             var prior=state;
             state=saved??new RoomProgress{level=number,seconds=level.TimeLimit,coins=coins,lives=prior?.lives??MaxLives,lifeTick=prior?.lifeTick??0,maxLifeAmountOverride=prior?.maxLifeAmountOverride??0,

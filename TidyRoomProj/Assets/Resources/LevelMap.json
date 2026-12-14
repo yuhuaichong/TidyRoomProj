@@ -1,0 +1,1004 @@
+{
+  "Levels": [
+    {
+      "LevelNumber": 1,
+      "InitOrderCount": 5,
+      "OrderCount": 4
+    },
+    {
+      "LevelNumber": 2,
+      "InitOrderCount": 20,
+      "OrderCount": 2
+    },
+    {
+      "LevelNumber": 3,
+      "InitOrderCount": 43,
+      "OrderCount": 5
+    },
+    {
+      "LevelNumber": 4,
+      "InitOrderCount": 48,
+      "OrderCount": 6
+    },
+    {
+      "LevelNumber": 5,
+      "InitOrderCount": 48,
+      "OrderCount": 5
+    },
+    {
+      "LevelNumber": 6,
+      "InitOrderCount": 44,
+      "OrderCount": 7
+    },
+    {
+      "LevelNumber": 7,
+      "InitOrderCount": 43,
+      "OrderCount": 5
+    },
+    {
+      "LevelNumber": 8,
+      "InitOrderCount": 46,
+      "OrderCount": 7
+    },
+    {
+      "LevelNumber": 9,
+      "InitOrderCount": 50,
+      "OrderCount": 6
+    },
+    {
+      "LevelNumber": 10,
+      "InitOrderCount": 46,
+      "OrderCount": 10
+    },
+    {
+      "LevelNumber": 11,
+      "InitOrderCount": 45,
+      "OrderCount": 9
+    },
+    {
+      "LevelNumber": 12,
+      "InitOrderCount": 48,
+      "OrderCount": 4
+    },
+    {
+      "LevelNumber": 13,
+      "InitOrderCount": 49,
+      "OrderCount": 4
+    },
+    {
+      "LevelNumber": 14,
+      "InitOrderCount": 47,
+      "OrderCount": 9
+    },
+    {
+      "LevelNumber": 15,
+      "InitOrderCount": 51,
+      "OrderCount": 6
+    },
+    {
+      "LevelNumber": 16,
+      "InitOrderCount": 51,
+      "OrderCount": 4
+    },
+    {
+      "LevelNumber": 17,
+      "InitOrderCount": 46,
+      "OrderCount": 15
+    },
+    {
+      "LevelNumber": 18,
+      "InitOrderCount": 47,
+      "OrderCount": 4
+    },
+    {
+      "LevelNumber": 19,
+      "InitOrderCount": 47,
+      "OrderCount": 6
+    },
+    {
+      "LevelNumber": 20,
+      "InitOrderCount": 44,
+      "OrderCount": 9
+    },
+    {
+      "LevelNumber": 21,
+      "InitOrderCount": 50,
+      "OrderCount": 10
+    },
+    {
+      "LevelNumber": 22,
+      "InitOrderCount": 52,
+      "OrderCount": 15
+    },
+    {
+      "LevelNumber": 23,
+      "InitOrderCount": 47,
+      "OrderCount": 7
+    },
+    {
+      "LevelNumber": 24,
+      "InitOrderCount": 46,
+      "OrderCount": 6
+    },
+    {
+      "LevelNumber": 25,
+      "InitOrderCount": 47,
+      "OrderCount": 12
+    },
+    {
+      "LevelNumber": 26,
+      "InitOrderCount": 46,
+      "OrderCount": 13
+    },
+    {
+      "LevelNumber": 27,
+      "InitOrderCount": 49,
+      "OrderCount": 11
+    },
+    {
+      "LevelNumber": 28,
+      "InitOrderCount": 55,
+      "OrderCount": 7
+    },
+    {
+      "LevelNumber": 29,
+      "InitOrderCount": 37,
+      "OrderCount": 7
+    },
+    {
+      "LevelNumber": 30,
+      "InitOrderCount": 41,
+      "OrderCount": 16
+    },
+    {
+      "LevelNumber": 31,
+      "InitOrderCount": 47,
+      "OrderCount": 9
+    },
+    {
+      "LevelNumber": 32,
+      "InitOrderCount": 53,
+      "OrderCount": 11
+    },
+    {
+      "LevelNumber": 33,
+      "InitOrderCount": 45,
+      "OrderCount": 13
+    },
+    {
+      "LevelNumber": 34,
+      "InitOrderCount": 55,
+      "OrderCount": 12
+    },
+    {
+      "LevelNumber": 35,
+      "InitOrderCount": 50,
+      "OrderCount": 6
+    },
+    {
+      "LevelNumber": 36,
+      "InitOrderCount": 39,
+      "OrderCount": 11
+    },
+    {
+      "LevelNumber": 37,
+      "InitOrderCount": 50,
+      "OrderCount": 8
+    },
+    {
+      "LevelNumber": 38,
+      "InitOrderCount": 44,
+      "OrderCount": 16
+    },
+    {
+      "LevelNumber": 39,
+      "InitOrderCount": 53,
+      "OrderCount": 8
+    },
+    {
+      "LevelNumber": 40,
+      "InitOrderCount": 51,
+      "OrderCount": 12
+    },
+    {
+      "LevelNumber": 41,
+      "InitOrderCount": 51,
+      "OrderCount": 11
+    },
+    {
+      "LevelNumber": 42,
+      "InitOrderCount": 49,
+      "OrderCount": 11
+    },
+    {
+      "LevelNumber": 43,
+      "InitOrderCount": 43,
+      "OrderCount": 6
+    },
+    {
+      "LevelNumber": 44,
+      "InitOrderCount": 49,
+      "OrderCount": 9
+    },
+    {
+      "LevelNumber": 45,
+      "InitOrderCount": 46,
+      "OrderCount": 5
+    },
+    {
+      "LevelNumber": 46,
+      "InitOrderCount": 46,
+      "OrderCount": 15
+    },
+    {
+      "LevelNumber": 47,
+      "InitOrderCount": 48,
+      "OrderCount": 15
+    },
+    {
+      "LevelNumber": 48,
+      "InitOrderCount": 46,
+      "OrderCount": 11
+    },
+    {
+      "LevelNumber": 49,
+      "InitOrderCount": 44,
+      "OrderCount": 8
+    },
+    {
+      "LevelNumber": 50,
+      "InitOrderCount": 55,
+      "OrderCount": 11
+    },
+    {
+      "LevelNumber": 51,
+      "InitOrderCount": 47,
+      "OrderCount": 29
+    },
+    {
+      "LevelNumber": 52,
+      "InitOrderCount": 52,
+      "OrderCount": 15
+    },
+    {
+      "LevelNumber": 53,
+      "InitOrderCount": 47,
+      "OrderCount": 15
+    },
+    {
+      "LevelNumber": 54,
+      "InitOrderCount": 45,
+      "OrderCount": 8
+    },
+    {
+      "LevelNumber": 55,
+      "InitOrderCount": 50,
+      "OrderCount": 8
+    },
+    {
+      "LevelNumber": 56,
+      "InitOrderCount": 45,
+      "OrderCount": 10
+    },
+    {
+      "LevelNumber": 57,
+      "InitOrderCount": 48,
+      "OrderCount": 12
+    },
+    {
+      "LevelNumber": 58,
+      "InitOrderCount": 50,
+      "OrderCount": 10
+    },
+    {
+      "LevelNumber": 59,
+      "InitOrderCount": 49,
+      "OrderCount": 8
+    },
+    {
+      "LevelNumber": 60,
+      "InitOrderCount": 46,
+      "OrderCount": 8
+    },
+    {
+      "LevelNumber": 61,
+      "InitOrderCount": 50,
+      "OrderCount": 10
+    },
+    {
+      "LevelNumber": 62,
+      "InitOrderCount": 46,
+      "OrderCount": 10
+    },
+    {
+      "LevelNumber": 63,
+      "InitOrderCount": 45,
+      "OrderCount": 13
+    },
+    {
+      "LevelNumber": 64,
+      "InitOrderCount": 48,
+      "OrderCount": 10
+    },
+    {
+      "LevelNumber": 65,
+      "InitOrderCount": 47,
+      "OrderCount": 10
+    },
+    {
+      "LevelNumber": 66,
+      "InitOrderCount": 50,
+      "OrderCount": 11
+    },
+    {
+      "LevelNumber": 67,
+      "InitOrderCount": 50,
+      "OrderCount": 24
+    },
+    {
+      "LevelNumber": 68,
+      "InitOrderCount": 51,
+      "OrderCount": 17
+    },
+    {
+      "LevelNumber": 69,
+      "InitOrderCount": 49,
+      "OrderCount": 9
+    },
+    {
+      "LevelNumber": 70,
+      "InitOrderCount": 46,
+      "OrderCount": 11
+    },
+    {
+      "LevelNumber": 71,
+      "InitOrderCount": 43,
+      "OrderCount": 23
+    },
+    {
+      "LevelNumber": 72,
+      "InitOrderCount": 45,
+      "OrderCount": 14
+    },
+    {
+      "LevelNumber": 73,
+      "InitOrderCount": 49,
+      "OrderCount": 22
+    },
+    {
+      "LevelNumber": 74,
+      "InitOrderCount": 56,
+      "OrderCount": 13
+    },
+    {
+      "LevelNumber": 75,
+      "InitOrderCount": 47,
+      "OrderCount": 22
+    },
+    {
+      "LevelNumber": 76,
+      "InitOrderCount": 50,
+      "OrderCount": 11
+    },
+    {
+      "LevelNumber": 77,
+      "InitOrderCount": 41,
+      "OrderCount": 12
+    },
+    {
+      "LevelNumber": 78,
+      "InitOrderCount": 52,
+      "OrderCount": 18
+    },
+    {
+      "LevelNumber": 79,
+      "InitOrderCount": 46,
+      "OrderCount": 16
+    },
+    {
+      "LevelNumber": 80,
+      "InitOrderCount": 40,
+      "OrderCount": 10
+    },
+    {
+      "LevelNumber": 81,
+      "InitOrderCount": 46,
+      "OrderCount": 18
+    },
+    {
+      "LevelNumber": 82,
+      "InitOrderCount": 47,
+      "OrderCount": 11
+    },
+    {
+      "LevelNumber": 83,
+      "InitOrderCount": 50,
+      "OrderCount": 13
+    },
+    {
+      "LevelNumber": 84,
+      "InitOrderCount": 48,
+      "OrderCount": 19
+    },
+    {
+      "LevelNumber": 85,
+      "InitOrderCount": 50,
+      "OrderCount": 13
+    },
+    {
+      "LevelNumber": 86,
+      "InitOrderCount": 45,
+      "OrderCount": 18
+    },
+    {
+      "LevelNumber": 87,
+      "InitOrderCount": 56,
+      "OrderCount": 32
+    },
+    {
+      "LevelNumber": 88,
+      "InitOrderCount": 43,
+      "OrderCount": 17
+    },
+    {
+      "LevelNumber": 89,
+      "InitOrderCount": 44,
+      "OrderCount": 19
+    },
+    {
+      "LevelNumber": 90,
+      "InitOrderCount": 48,
+      "OrderCount": 38
+    },
+    {
+      "LevelNumber": 91,
+      "InitOrderCount": 50,
+      "OrderCount": 50
+    },
+    {
+      "LevelNumber": 92,
+      "InitOrderCount": 46,
+      "OrderCount": 13
+    },
+    {
+      "LevelNumber": 93,
+      "InitOrderCount": 48,
+      "OrderCount": 23
+    },
+    {
+      "LevelNumber": 94,
+      "InitOrderCount": 49,
+      "OrderCount": 35
+    },
+    {
+      "LevelNumber": 95,
+      "InitOrderCount": 57,
+      "OrderCount": 27
+    },
+    {
+      "LevelNumber": 96,
+      "InitOrderCount": 48,
+      "OrderCount": 14
+    },
+    {
+      "LevelNumber": 97,
+      "InitOrderCount": 54,
+      "OrderCount": 15
+    },
+    {
+      "LevelNumber": 98,
+      "InitOrderCount": 52,
+      "OrderCount": 32
+    },
+    {
+      "LevelNumber": 99,
+      "InitOrderCount": 49,
+      "OrderCount": 15
+    },
+    {
+      "LevelNumber": 100,
+      "InitOrderCount": 46,
+      "OrderCount": 46
+    },
+    {
+      "LevelNumber": 101,
+      "InitOrderCount": 49,
+      "OrderCount": 49
+    },
+    {
+      "LevelNumber": 102,
+      "InitOrderCount": 56,
+      "OrderCount": 56
+    },
+    {
+      "LevelNumber": 103,
+      "InitOrderCount": 48,
+      "OrderCount": 48
+    },
+    {
+      "LevelNumber": 104,
+      "InitOrderCount": 57,
+      "OrderCount": 57
+    },
+    {
+      "LevelNumber": 105,
+      "InitOrderCount": 46,
+      "OrderCount": 46
+    },
+    {
+      "LevelNumber": 106,
+      "InitOrderCount": 46,
+      "OrderCount": 46
+    },
+    {
+      "LevelNumber": 107,
+      "InitOrderCount": 47,
+      "OrderCount": 47
+    },
+    {
+      "LevelNumber": 108,
+      "InitOrderCount": 49,
+      "OrderCount": 49
+    },
+    {
+      "LevelNumber": 109,
+      "InitOrderCount": 51,
+      "OrderCount": 51
+    },
+    {
+      "LevelNumber": 110,
+      "InitOrderCount": 46,
+      "OrderCount": 46
+    },
+    {
+      "LevelNumber": 111,
+      "InitOrderCount": 48,
+      "OrderCount": 48
+    },
+    {
+      "LevelNumber": 112,
+      "InitOrderCount": 47,
+      "OrderCount": 47
+    },
+    {
+      "LevelNumber": 113,
+      "InitOrderCount": 47,
+      "OrderCount": 47
+    },
+    {
+      "LevelNumber": 114,
+      "InitOrderCount": 51,
+      "OrderCount": 51
+    },
+    {
+      "LevelNumber": 115,
+      "InitOrderCount": 46,
+      "OrderCount": 46
+    },
+    {
+      "LevelNumber": 116,
+      "InitOrderCount": 47,
+      "OrderCount": 47
+    },
+    {
+      "LevelNumber": 117,
+      "InitOrderCount": 48,
+      "OrderCount": 48
+    },
+    {
+      "LevelNumber": 118,
+      "InitOrderCount": 46,
+      "OrderCount": 46
+    },
+    {
+      "LevelNumber": 119,
+      "InitOrderCount": 49,
+      "OrderCount": 49
+    },
+    {
+      "LevelNumber": 120,
+      "InitOrderCount": 50,
+      "OrderCount": 50
+    },
+    {
+      "LevelNumber": 121,
+      "InitOrderCount": 48,
+      "OrderCount": 48
+    },
+    {
+      "LevelNumber": 122,
+      "InitOrderCount": 47,
+      "OrderCount": 47
+    },
+    {
+      "LevelNumber": 123,
+      "InitOrderCount": 49,
+      "OrderCount": 49
+    },
+    {
+      "LevelNumber": 124,
+      "InitOrderCount": 48,
+      "OrderCount": 48
+    },
+    {
+      "LevelNumber": 125,
+      "InitOrderCount": 49,
+      "OrderCount": 49
+    },
+    {
+      "LevelNumber": 126,
+      "InitOrderCount": 48,
+      "OrderCount": 48
+    },
+    {
+      "LevelNumber": 127,
+      "InitOrderCount": 49,
+      "OrderCount": 49
+    },
+    {
+      "LevelNumber": 128,
+      "InitOrderCount": 48,
+      "OrderCount": 48
+    },
+    {
+      "LevelNumber": 129,
+      "InitOrderCount": 49,
+      "OrderCount": 49
+    },
+    {
+      "LevelNumber": 130,
+      "InitOrderCount": 49,
+      "OrderCount": 49
+    },
+    {
+      "LevelNumber": 131,
+      "InitOrderCount": 52,
+      "OrderCount": 52
+    },
+    {
+      "LevelNumber": 132,
+      "InitOrderCount": 48,
+      "OrderCount": 48
+    },
+    {
+      "LevelNumber": 133,
+      "InitOrderCount": 48,
+      "OrderCount": 48
+    },
+    {
+      "LevelNumber": 134,
+      "InitOrderCount": 46,
+      "OrderCount": 46
+    },
+    {
+      "LevelNumber": 135,
+      "InitOrderCount": 49,
+      "OrderCount": 49
+    },
+    {
+      "LevelNumber": 136,
+      "InitOrderCount": 49,
+      "OrderCount": 49
+    },
+    {
+      "LevelNumber": 137,
+      "InitOrderCount": 57,
+      "OrderCount": 57
+    },
+    {
+      "LevelNumber": 138,
+      "InitOrderCount": 52,
+      "OrderCount": 52
+    },
+    {
+      "LevelNumber": 139,
+      "InitOrderCount": 49,
+      "OrderCount": 49
+    },
+    {
+      "LevelNumber": 140,
+      "InitOrderCount": 50,
+      "OrderCount": 50
+    },
+    {
+      "LevelNumber": 141,
+      "InitOrderCount": 48,
+      "OrderCount": 48
+    },
+    {
+      "LevelNumber": 142,
+      "InitOrderCount": 48,
+      "OrderCount": 48
+    },
+    {
+      "LevelNumber": 143,
+      "InitOrderCount": 52,
+      "OrderCount": 52
+    },
+    {
+      "LevelNumber": 144,
+      "InitOrderCount": 50,
+      "OrderCount": 50
+    },
+    {
+      "LevelNumber": 145,
+      "InitOrderCount": 48,
+      "OrderCount": 48
+    },
+    {
+      "LevelNumber": 146,
+      "InitOrderCount": 56,
+      "OrderCount": 56
+    },
+    {
+      "LevelNumber": 147,
+      "InitOrderCount": 52,
+      "OrderCount": 52
+    },
+    {
+      "LevelNumber": 148,
+      "InitOrderCount": 52,
+      "OrderCount": 52
+    },
+    {
+      "LevelNumber": 149,
+      "InitOrderCount": 47,
+      "OrderCount": 47
+    },
+    {
+      "LevelNumber": 150,
+      "InitOrderCount": 47,
+      "OrderCount": 47
+    },
+    {
+      "LevelNumber": 151,
+      "InitOrderCount": 55,
+      "OrderCount": 55
+    },
+    {
+      "LevelNumber": 152,
+      "InitOrderCount": 48,
+      "OrderCount": 48
+    },
+    {
+      "LevelNumber": 153,
+      "InitOrderCount": 47,
+      "OrderCount": 47
+    },
+    {
+      "LevelNumber": 154,
+      "InitOrderCount": 52,
+      "OrderCount": 52
+    },
+    {
+      "LevelNumber": 155,
+      "InitOrderCount": 53,
+      "OrderCount": 53
+    },
+    {
+      "LevelNumber": 156,
+      "InitOrderCount": 51,
+      "OrderCount": 51
+    },
+    {
+      "LevelNumber": 157,
+      "InitOrderCount": 55,
+      "OrderCount": 55
+    },
+    {
+      "LevelNumber": 158,
+      "InitOrderCount": 52,
+      "OrderCount": 52
+    },
+    {
+      "LevelNumber": 159,
+      "InitOrderCount": 51,
+      "OrderCount": 51
+    },
+    {
+      "LevelNumber": 160,
+      "InitOrderCount": 48,
+      "OrderCount": 48
+    },
+    {
+      "LevelNumber": 161,
+      "InitOrderCount": 50,
+      "OrderCount": 50
+    },
+    {
+      "LevelNumber": 162,
+      "InitOrderCount": 52,
+      "OrderCount": 52
+    },
+    {
+      "LevelNumber": 163,
+      "InitOrderCount": 51,
+      "OrderCount": 51
+    },
+    {
+      "LevelNumber": 164,
+      "InitOrderCount": 50,
+      "OrderCount": 50
+    },
+    {
+      "LevelNumber": 165,
+      "InitOrderCount": 52,
+      "OrderCount": 52
+    },
+    {
+      "LevelNumber": 166,
+      "InitOrderCount": 52,
+      "OrderCount": 52
+    },
+    {
+      "LevelNumber": 167,
+      "InitOrderCount": 50,
+      "OrderCount": 50
+    },
+    {
+      "LevelNumber": 168,
+      "InitOrderCount": 52,
+      "OrderCount": 52
+    },
+    {
+      "LevelNumber": 169,
+      "InitOrderCount": 54,
+      "OrderCount": 54
+    },
+    {
+      "LevelNumber": 170,
+      "InitOrderCount": 50,
+      "OrderCount": 50
+    },
+    {
+      "LevelNumber": 171,
+      "InitOrderCount": 54,
+      "OrderCount": 54
+    },
+    {
+      "LevelNumber": 172,
+      "InitOrderCount": 55,
+      "OrderCount": 55
+    },
+    {
+      "LevelNumber": 173,
+      "InitOrderCount": 53,
+      "OrderCount": 53
+    },
+    {
+      "LevelNumber": 174,
+      "InitOrderCount": 50,
+      "OrderCount": 50
+    },
+    {
+      "LevelNumber": 175,
+      "InitOrderCount": 49,
+      "OrderCount": 49
+    },
+    {
+      "LevelNumber": 176,
+      "InitOrderCount": 51,
+      "OrderCount": 51
+    },
+    {
+      "LevelNumber": 177,
+      "InitOrderCount": 57,
+      "OrderCount": 57
+    },
+    {
+      "LevelNumber": 178,
+      "InitOrderCount": 54,
+      "OrderCount": 54
+    },
+    {
+      "LevelNumber": 179,
+      "InitOrderCount": 53,
+      "OrderCount": 53
+    },
+    {
+      "LevelNumber": 180,
+      "InitOrderCount": 46,
+      "OrderCount": 46
+    },
+    {
+      "LevelNumber": 181,
+      "InitOrderCount": 54,
+      "OrderCount": 54
+    },
+    {
+      "LevelNumber": 182,
+      "InitOrderCount": 56,
+      "OrderCount": 56
+    },
+    {
+      "LevelNumber": 183,
+      "InitOrderCount": 56,
+      "OrderCount": 56
+    },
+    {
+      "LevelNumber": 184,
+      "InitOrderCount": 50,
+      "OrderCount": 50
+    },
+    {
+      "LevelNumber": 185,
+      "InitOrderCount": 54,
+      "OrderCount": 54
+    },
+    {
+      "LevelNumber": 186,
+      "InitOrderCount": 55,
+      "OrderCount": 55
+    },
+    {
+      "LevelNumber": 187,
+      "InitOrderCount": 54,
+      "OrderCount": 54
+    },
+    {
+      "LevelNumber": 188,
+      "InitOrderCount": 55,
+      "OrderCount": 55
+    },
+    {
+      "LevelNumber": 189,
+      "InitOrderCount": 53,
+      "OrderCount": 53
+    },
+    {
+      "LevelNumber": 190,
+      "InitOrderCount": 54,
+      "OrderCount": 54
+    },
+    {
+      "LevelNumber": 191,
+      "InitOrderCount": 57,
+      "OrderCount": 57
+    },
+    {
+      "LevelNumber": 192,
+      "InitOrderCount": 47,
+      "OrderCount": 47
+    },
+    {
+      "LevelNumber": 193,
+      "InitOrderCount": 52,
+      "OrderCount": 52
+    },
+    {
+      "LevelNumber": 194,
+      "InitOrderCount": 50,
+      "OrderCount": 50
+    },
+    {
+      "LevelNumber": 195,
+      "InitOrderCount": 49,
+      "OrderCount": 49
+    },
+    {
+      "LevelNumber": 196,
+      "InitOrderCount": 52,
+      "OrderCount": 52
+    },
+    {
+      "LevelNumber": 197,
+      "InitOrderCount": 55,
+      "OrderCount": 55
+    },
+    {
+      "LevelNumber": 198,
+      "InitOrderCount": 49,
+      "OrderCount": 49
+    },
+    {
+      "LevelNumber": 199,
+      "InitOrderCount": 58,
+      "OrderCount": 58
+    },
+    {
+      "LevelNumber": 200,
+      "InitOrderCount": 56,
+      "OrderCount": 56
+    }
+  ]
+}

@@ -13,6 +13,7 @@ namespace TidyRoom
         public float TimeLimit;
         public LevelOrder[] Orders;
         public RoomItem[] Items;
+        [NonSerialized] public int SourceOrderCount;
     }
     [Serializable] public class ItemOutline { public string id; public Vector2[] touch, image; }
     [Serializable] class ShapeFile { public ItemOutline[] items; }
@@ -34,6 +35,7 @@ namespace TidyRoom
             var file = Resources.Load<TextAsset>($"Levels/level_{source:D5}");
             if(!file)return null;
             var data=JsonUtility.FromJson<RoomLevel>(file.text);
+            RoomLevelMap.Load().Apply(data,number,source);
             if(resolved.cycle>0)
             {
                 data.LevelNumber=number;

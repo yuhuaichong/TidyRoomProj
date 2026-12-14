@@ -155,6 +155,7 @@ public static partial class PickupEffectsVerification
                 basketPosition=basket.localPosition;basketScale=basket.localScale;
             }
             if(EditorApplication.timeSinceStartup-started>45)throw new TimeoutException("Pickup effects step "+step);
+            if(LevelMapCheck){TickLevelMap();return;}
             if(TrayLandingCheck){TickTrayLanding();return;}
             if(BasketIntegrationCheck){TickBasketIntegration();return;}
             if(BasketFlowCheck){TickBasketFlow();return;}
@@ -789,6 +790,7 @@ public static partial class PickupEffectsVerification
         if(frame){frame.Release();UnityEngine.Object.DestroyImmediate(frame);frame=null;}
         Directory.CreateDirectory(Output);
         string name=ReportName;
+        if(LevelMapCheck){name="level-map";RestoreLevelMap();SessionState.EraseBool(Session+".LevelMap");}
         if(NoAdsCampaignCheck)offerTransport?.Release.TrySetResult(true);
         if(ProfileEditing)DisposeProfileTransport();
         if(Snapshot)DisposeSnapshot();

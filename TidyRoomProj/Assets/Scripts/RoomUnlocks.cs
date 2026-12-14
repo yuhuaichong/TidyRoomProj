@@ -18,6 +18,7 @@ namespace TidyRoom
         public int MaximumBaskets=>RoundBaskets.Maximum(3);
         void ResetRoundUnlocks(RoomProgress progress,RoomLevel data)
         {
+            progress.activeOrderCount=data.Orders.Length;
             progress.slotUnlockConfig=configuredSlots.Clone();progress.basketUnlockConfig=configuredBaskets.Clone();progress.fillButtonActive=configuredFillActive;
             progress.hasUnlockSnapshot=true;
             progress.trayCapacity=progress.slotUnlockConfig.Initial(7);
