@@ -1,0 +1,155 @@
+{
+  "source": "E:\\XrProj\\ArrowProj\\arrow\\Assets\\Gen\\Data\\tbpayregion.bytes",
+  "rows": [
+    {
+      "Sn": 1,
+      "Code": "US",
+      "Channels": "1,2,0,13,8,9",
+      "Mark": "$",
+      "Decimal": 2,
+      "ExchangeRate": 1.0,
+      "Lang": "English",
+      "NANP": 1
+    },
+    {
+      "Sn": 2,
+      "Code": "CA",
+      "Channels": "0,3",
+      "Mark": "$",
+      "Decimal": 2,
+      "ExchangeRate": 1.2000000476837158,
+      "Lang": "English",
+      "NANP": 1
+    },
+    {
+      "Sn": 3,
+      "Code": "MX",
+      "Channels": "0,4,5",
+      "Mark": "$",
+      "Decimal": 2,
+      "ExchangeRate": 10.0,
+      "Lang": "Spanish",
+      "NANP": 52
+    },
+    {
+      "Sn": 4,
+      "Code": "BR",
+      "Channels": "6,0,4,7,8,9",
+      "Mark": "R$",
+      "Decimal": 2,
+      "ExchangeRate": 2.5,
+      "Lang": "Brazilian_Portuguese",
+      "NANP": 55
+    },
+    {
+      "Sn": 5,
+      "Code": "GB",
+      "Channels": "0,8,9",
+      "Mark": "£",
+      "Decimal": 2,
+      "ExchangeRate": 0.6700000166893005,
+      "Lang": "English",
+      "NANP": 44
+    },
+    {
+      "Sn": 6,
+      "Code": "DE",
+      "Channels": "0,10",
+      "Mark": "€",
+      "Decimal": 2,
+      "ExchangeRate": 0.7200000286102295,
+      "Lang": "German",
+      "NANP": 49
+    },
+    {
+      "Sn": 7,
+      "Code": "FR",
+      "Channels": "0,11",
+      "Mark": "€",
+      "Decimal": 2,
+      "ExchangeRate": 0.7200000286102295,
+      "Lang": "French",
+      "NANP": 33
+    },
+    {
+      "Sn": 8,
+      "Code": "JP",
+      "Channels": "12,0",
+      "Mark": "¥",
+      "Decimal": 0,
+      "ExchangeRate": 95.0,
+      "Lang": "Japanese",
+      "NANP": 81
+    },
+    {
+      "Sn": 9,
+      "Code": "AU",
+      "Channels": "0",
+      "Mark": "$",
+      "Decimal": 2,
+      "ExchangeRate": 1.5,
+      "Lang": "English",
+      "NANP": 61
+    },
+    {
+      "Sn": 10,
+      "Code": "KR",
+      "Channels": "0",
+      "Mark": "₩",
+      "Decimal": 0,
+      "ExchangeRate": 880.0,
+      "Lang": "Korean",
+      "NANP": 82
+    },
+    {
+      "Sn": 11,
+      "Code": "ID",
+      "Channels": "0,8,9",
+      "Mark": "Rp",
+      "Decimal": 0,
+      "ExchangeRate": 4800.0,
+      "Lang": "Indonesian",
+      "NANP": 62
+    },
+    {
+      "Sn": 12,
+      "Code": "RU",
+      "Channels": "0",
+      "Mark": "₽",
+      "Decimal": 0,
+      "ExchangeRate": 25.0,
+      "Lang": "Russian",
+      "NANP": 7
+    },
+    {
+      "Sn": 13,
+      "Code": "IN",
+      "Channels": "0",
+      "Mark": "₹",
+      "Decimal": 0,
+      "ExchangeRate": 20.399999618530273,
+      "Lang": "Hindi",
+      "NANP": 91
+    },
+    {
+      "Sn": 14,
+      "Code": "TH",
+      "Channels": "0",
+      "Mark": "฿",
+      "Decimal": 0,
+      "ExchangeRate": 12.0,
+      "Lang": "Thai",
+      "NANP": 66
+    },
+    {
+      "Sn": 15,
+      "Code": "TR",
+      "Channels": "0",
+      "Mark": "₺",
+      "Decimal": 0,
+      "ExchangeRate": 15.0,
+      "Lang": "Turkish",
+      "NANP": 90
+    }
+  ]
+}

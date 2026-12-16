@@ -84,6 +84,7 @@ namespace TidyRoom
         void ApplyRemoteBindings(IEnumerable<string> changed)
         {
             var keys=new HashSet<string>(changed,StringComparer.Ordinal);
+            if(Commercial&&keys.Contains("Commercialization")&&RemoteConfigs.TryGet<string>("Commercialization",out var commercialPayload))Commercial.ApplyConfig(commercialPayload);
             void Amount(string key,Action<int> assign){if(keys.Contains(key) && RemoteConfigs.TryGet<int>(key,out var value) && value>=0)assign(value);}
             Amount("BaseCoinReward",value=>BaseWinCoins=value);
             Amount("NormalLevelCoinRewardMultiplier",value=>normalWinMultiplier=value);

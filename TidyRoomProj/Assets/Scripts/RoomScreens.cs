@@ -151,7 +151,7 @@ namespace TidyRoom
                 profileTutorialShown=state.profileTutorialShown,purchaseTransactions=state.purchaseTransactions,
                 username=state.username,avatar=state.avatar,nameChangeCount=state.nameChangeCount,noAds=state.noAds,
                 adContinuationDay=state.adContinuationDay,adContinuationDayCount=state.adContinuationDayCount,bonuses=state.bonuses,
-                server=state.server,firstTryWinCount=state.firstTryWinCount};
+                server=state.server,firstTryWinCount=state.firstTryWinCount,commercialState=state.commercialState};
             ShowHome();
             StartCoinCollection(amount,before);
         }

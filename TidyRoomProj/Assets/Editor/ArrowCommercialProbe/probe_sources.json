@@ -1,0 +1,62 @@
+[
+  {
+    "source": "Assets/Scripts/Modules/Withdraw/WithdrawModule.cs",
+    "sha256": "39a28899e2fbf940817bbaec9194efb06e40cc23c8ee7f91c34b88ba5aac0677",
+    "wrapped": "WithdrawModule.cs"
+  },
+  {
+    "source": "Assets/Scripts/Modules/Withdraw/WithdrawModule_Lucky.cs",
+    "sha256": "8ee40d89c97b9350b02bf24d4cd192a3120bf6758cac7d523118f38e6716f71a",
+    "wrapped": "WithdrawModule_Lucky.cs"
+  },
+  {
+    "source": "Assets/Scripts/Modules/Withdraw/ProgressGoalConfig.cs",
+    "sha256": "d8d4a28c861f5bb76a9a88ca7724a304dd747c3da1fc54c6be42a25b91f576fa",
+    "wrapped": "ProgressGoalConfig.cs"
+  },
+  {
+    "source": "Assets/Scripts/Modules/Withdraw/CommercialCopy.cs",
+    "sha256": "3853e8a2585db393fb3e9ed84bd9380ffb1ec38f75b6a08d803fba75afecf1c4",
+    "wrapped": "CommercialCopy.cs"
+  },
+  {
+    "source": "Assets/Scripts/Modules/Withdraw/WStatu.cs",
+    "sha256": "a09d9d27cd5e9aa30ba6cae49698cef2e7e6d08e93586f284b69afde8250a2a1",
+    "wrapped": "WStatu.cs"
+  },
+  {
+    "source": "Assets/Scripts/Modules/Withdraw/WHRecord.cs",
+    "sha256": "90cde8d6879bcf596f02b9a44228deeb13a7f883563646ff7574e8708835c73c",
+    "wrapped": "WHRecord.cs"
+  },
+  {
+    "source": "Assets/Scripts/Modules/Ad/FullscreenAdRequest.cs",
+    "sha256": "991dbc4a05e2b973a21eacb46dd13b0c1c3a447f9c88fe60aaf3dcb850fb9783",
+    "wrapped": "FullscreenAdRequest.cs"
+  },
+  {
+    "source": "Assets/Scripts/Modules/Network/CommercialConfig.cs",
+    "sha256": "fb5644287cca16797058fb0d1047e6a44567439fc166c9fd90581153b22701ff",
+    "wrapped": "CommercialConfig.cs"
+  },
+  {
+    "source": "Assets/Scripts/Facade/Withdraw/FacadeWithdraw.cs",
+    "sha256": "6b8e1b55fe4ce6614f589fb8139f77cd63be56261eb8e376eeea160991da118d",
+    "wrapped": "FacadeWithdraw.cs"
+  },
+  {
+    "source": "Assets/Scripts/_Game/GameDefines.cs",
+    "sha256": "96a3dc83dd466c222e87c0c14c3ab8485a2ecd7b38fd4d65f2369151c10f1a8e",
+    "wrapped": "GameDefines.cs"
+  },
+  {
+    "source": "Assets/Scripts/Tools/SPlayerPrefs/PlayerPrefDefines.cs",
+    "sha256": "7b40d11ce4988904948f16bb2404c06b6d4026e30c1aef6de04923b23c65c634",
+    "wrapped": "PlayerPrefDefines.cs"
+  },
+  {
+    "source": "Assets/Scripts/Modules/PayType/PayNode.cs",
+    "sha256": "f68a0875b45750153d98a325787f5cffa4ef32e9bc1f182975b0f1371ae34cec",
+    "wrapped": "PayNode.cs"
+  }
+]

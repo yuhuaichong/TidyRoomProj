@@ -97,7 +97,7 @@ namespace TidyRoom
         }
         void CheckRoundCompletion()
         {
-            if(state==null || state.lost || home || modal || flights.Count>0 || completingBaskets.Count>0)return;
+            if(state==null || state.lost || home || modal || flights.Count>0 || completingBaskets.Count>0 || Commercial&&Commercial.BlocksInput)return;
             if(Array.TrueForAll(state.basketOrders,order=>order<0) && state.nextOrder>=level.Orders.Length)
             {Sound(AudioClipType.LevelWin);ShowDialog("LevelWinDialog");}
             else if(state.tray.Count>=state.trayCapacity)

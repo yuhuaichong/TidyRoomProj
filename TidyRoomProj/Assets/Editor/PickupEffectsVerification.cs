@@ -58,6 +58,7 @@ public static partial class PickupEffectsVerification
         }
         TidyRoomProject.OpenScene();
         var target=UnityEngine.Object.FindFirstObjectByType<RoomGame>();
+        target.enableCommercialization=false; // Preserve legacy feature-isolation suites; the commercial Play-mode suite enables the complete new flow.
         target.useSave=true;target.saveSlot=Save;
         var seed=new RoomProgress{level=1,seconds=180};
         if(LoopConfigCheck)SeedLoopConfig(seed);

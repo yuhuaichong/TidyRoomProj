@@ -130,7 +130,7 @@ namespace TidyRoom
                 Sound(AudioClipType.TimeAdded);
             }
             if(tutorial){Destroy(tutorial.gameObject);tutorial=null;}
-            CloseDialog();RefreshHud();RestartLevelMusic();Persist();
+            CloseDialog();RefreshHud();RestartLevelMusic();Commercial?.ResumeAfterContinuation();Persist();
         }
         void OpenFailureShop()
         {

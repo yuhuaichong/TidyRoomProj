@@ -1,0 +1,13 @@
+#if UNITY_EDITOR
+namespace ArrowCommercialProbe {
+public enum WStatu
+{
+    Progress = 0,//����Ŀ��
+    Duration,//ʱ��Ŀ��
+    TargetW,//���Ŀ��
+    CheckIn,//ǩ�������汾��ɺ���ͣ���ڴ˽׶Σ�
+    Finish,//�ѷ��������汾��������ʵ����
+}
+
+}
+#endif

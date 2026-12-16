@@ -1,0 +1,41 @@
+{
+  "source": "E:\\XrProj\\ArrowProj\\arrow\\Assets\\Gen\\Data\\tbluckyspin.bytes",
+  "rows": [
+    {
+      "Sn": 0,
+      "Type": 0,
+      "Count": 10.0,
+      "Probability": 6
+    },
+    {
+      "Sn": 1,
+      "Type": 1,
+      "Count": 1.0,
+      "Probability": 3
+    },
+    {
+      "Sn": 2,
+      "Type": 0,
+      "Count": 20.0,
+      "Probability": 2
+    },
+    {
+      "Sn": 3,
+      "Type": 0,
+      "Count": 10.0,
+      "Probability": 6
+    },
+    {
+      "Sn": 4,
+      "Type": 2,
+      "Count": 1.0,
+      "Probability": 3
+    },
+    {
+      "Sn": 5,
+      "Type": 0,
+      "Count": 30.0,
+      "Probability": 1
+    }
+  ]
+}

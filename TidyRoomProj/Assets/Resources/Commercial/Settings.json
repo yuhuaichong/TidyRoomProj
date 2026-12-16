@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "backendUrl": "",
+  "countryOverride": "",
+  "languageOverride": "",
+  "adTimeoutSeconds": 30,
+  "networkTimeoutSeconds": 7,
+  "analyticsCapacity": 200,
+  "ext": {}
+}

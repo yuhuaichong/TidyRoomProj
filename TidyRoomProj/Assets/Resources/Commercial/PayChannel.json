@@ -1,0 +1,110 @@
+{
+  "source": "E:\\XrProj\\ArrowProj\\arrow\\Assets\\Gen\\Data\\tbpaychannel.bytes",
+  "rows": [
+    {
+      "Sn": 0,
+      "Name": "PayPal",
+      "InfoType": 1,
+      "PicPath": "Sprites/UI/PayType/TogglePic/paypal.png",
+      "IconPath": "Sprites/UI/PayType/Icon/paypal_s.png"
+    },
+    {
+      "Sn": 1,
+      "Name": "Venmo",
+      "InfoType": 2,
+      "PicPath": "Sprites/UI/PayType/TogglePic/venmo.png",
+      "IconPath": "Sprites/UI/PayType/Icon/venmo_s.png"
+    },
+    {
+      "Sn": 2,
+      "Name": "zelle",
+      "InfoType": 2,
+      "PicPath": "Sprites/UI/PayType/TogglePic/zelle.png",
+      "IconPath": "Sprites/UI/PayType/Icon/zelle_s.png"
+    },
+    {
+      "Sn": 3,
+      "Name": "Interac e-Transfer",
+      "InfoType": 3,
+      "PicPath": "Sprites/UI/PayType/TogglePic/etransfer.png",
+      "IconPath": "Sprites/UI/PayType/Icon/etransfer_s.png"
+    },
+    {
+      "Sn": 4,
+      "Name": "Mercado Pago",
+      "InfoType": 3,
+      "PicPath": "Sprites/UI/PayType/TogglePic/pago.png",
+      "IconPath": "Sprites/UI/PayType/Icon/pago_s.png"
+    },
+    {
+      "Sn": 5,
+      "Name": "BBVA Wallet",
+      "InfoType": 3,
+      "PicPath": "Sprites/UI/PayType/TogglePic/bbva.png",
+      "IconPath": "Sprites/UI/PayType/Icon/bbva_s.png"
+    },
+    {
+      "Sn": 6,
+      "Name": "Pix",
+      "InfoType": 3,
+      "PicPath": "Sprites/UI/PayType/TogglePic/pix.png",
+      "IconPath": "Sprites/UI/PayType/Icon/pix_s.png"
+    },
+    {
+      "Sn": 7,
+      "Name": "PicPay",
+      "InfoType": 3,
+      "PicPath": "Sprites/UI/PayType/TogglePic/picpay.png",
+      "IconPath": "Sprites/UI/PayType/Icon/picpay_s.png"
+    },
+    {
+      "Sn": 8,
+      "Name": "Skrill",
+      "InfoType": 3,
+      "PicPath": "Sprites/UI/PayType/TogglePic/skrill.png",
+      "IconPath": "Sprites/UI/PayType/Icon/skrill_s.png"
+    },
+    {
+      "Sn": 9,
+      "Name": "Revolut",
+      "InfoType": 3,
+      "PicPath": "Sprites/UI/PayType/TogglePic/revolut.png",
+      "IconPath": "Sprites/UI/PayType/Icon/revolut_s.png"
+    },
+    {
+      "Sn": 10,
+      "Name": "Sofort Banking",
+      "InfoType": 3,
+      "PicPath": "Sprites/UI/PayType/TogglePic/sofort.png",
+      "IconPath": "Sprites/UI/PayType/Icon/sofort_s.png"
+    },
+    {
+      "Sn": 11,
+      "Name": "Paylib",
+      "InfoType": 3,
+      "PicPath": "Sprites/UI/PayType/TogglePic/paylib.png",
+      "IconPath": "Sprites/UI/PayType/Icon/paylib_s.png"
+    },
+    {
+      "Sn": 12,
+      "Name": "PayPay",
+      "InfoType": 3,
+      "PicPath": "Sprites/UI/PayType/TogglePic/paypay.png",
+      "IconPath": "Sprites/UI/PayType/Icon/paypay_s.png"
+    },
+    {
+      "Sn": 13,
+      "Name": "CashApp",
+      "InfoType": 3,
+      "PicPath": "Sprites/UI/PayType/TogglePic/cashapp.png",
+      "IconPath": "Sprites/UI/PayType/Icon/cashapp_s.png"
+    },
+    {
+      "Sn": 14,
+      "Name": "Other",
+      "InfoType": 4,
+      "PicPath": "Sprites/UI/PayType/TogglePic/other.png",
+      "IconPath": "Sprites/UI/PayType/Icon/other_s.png"
+    }
+  ]
+}

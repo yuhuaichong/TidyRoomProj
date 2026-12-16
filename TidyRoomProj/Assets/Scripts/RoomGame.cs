@@ -34,6 +34,7 @@ namespace TidyRoom
         public bool lifeWasFree;
         public int firstTryWinCount;
         public RoomServerData server;
+        public string commercialState="";
     }
 
     public sealed partial class RoomGame : MonoBehaviour
@@ -162,9 +163,10 @@ namespace TidyRoom
         }
         void Persist()
         {
+            if(Commercial?.Store?.InTransaction==true)return;
             if (useSave && state!=null) { PlayerPrefs.SetString(saveSlot,JsonUtility.ToJson(state)); PlayerPrefs.Save(); }
         }
-        void OnDestroy(){if(hintMaterial)Destroy(hintMaterial);}
+        void OnDestroy(){if(Commercial)Commercial.Shutdown();if(hintMaterial)Destroy(hintMaterial);}
         void OnApplicationPause(bool paused)
         {
             if(paused){ReleaseButtonPress();Persist();ScheduleLocalNotifications();}
@@ -208,7 +210,7 @@ namespace TidyRoom
                 profileTutorialShown=prior?.profileTutorialShown??false,purchaseTransactions=prior?.purchaseTransactions??new List<string>(),
                 username=prior?.username??"",avatar=prior?.avatar??"",nameChangeCount=prior?.nameChangeCount??0,noAds=prior?.noAds??false,
                 adContinuationDay=prior?.adContinuationDay??"",adContinuationDayCount=prior?.adContinuationDayCount??0,
-                bonuses=prior?.bonuses??new RoomBonusInventory(),server=prior?.server,firstTryWinCount=prior?.firstTryWinCount??0};
+                bonuses=prior?.bonuses??new RoomBonusInventory(),server=prior?.server,firstTryWinCount=prior?.firstTryWinCount??0,commercialState=prior?.commercialState??""};
             if(saved==null)ResetRoundUnlocks(state,level);else RestoreRoundUnlocks();
             state.atHome=false;
             if(state.sourceLevel==0)state.sourceLevel=loopConfig.Resolve(number).source;
@@ -237,6 +239,7 @@ namespace TidyRoom
             RefreshHud();badgeMilestones=new RoomFeedbackMilestones(OrderProgress);ResetItemFeedback(); PlayMusic("InGameMusic"); UpdateHand(); SetupPinch(); Persist();
             if(remoteConfigs!=null)ReevaluateRemoteConfigs();
             ResumeCompletedBaskets();
+            InitializeCommercial();
             if(state.lost)ShowDialog("LevelLoseDialog");
             else if(Array.TrueForAll(state.basketOrders,id=>id<0) && state.nextOrder>=level.Orders.Length)ShowDialog("LevelWinDialog");
             else if(state.tray.Count>=state.trayCapacity && flights.Count==0 && completingBaskets.Count==0)
@@ -266,9 +269,17 @@ namespace TidyRoom
             float controlsScale=Mathf.Min(1,safeWidth/narrowPhoneWidth);
             top.localScale=Vector3.one*controlsScale;
             top.localPosition=new Vector3(safeCenter.x,(safe.yMax/height-.5f)*h-.694f*controlsScale,0);
+            if(Commercial)
+            {
+                hud.localPosition=commercialHudRest+Vector3.down*.55f;
+                var restart=top.Find("RestartButton");var pause=top.Find("PauseButton");
+                if(restart){var position=restart.localPosition;position.x=-safeWidth/(2*controlsScale)+.36f;restart.localPosition=position;}
+                if(pause){var position=pause.localPosition;position.x=safeWidth/(2*controlsScale)-.36f;pause.localPosition=position;}
+            }
             bottom.localPosition=new Vector3(safeCenter.x,(safe.yMin/height-.5f)*h,0);
             if(home)FitHome(safeCenter,safeWidth,h*safe.height/height);
             if(modal) FitModal(safeCenter,safeWidth,h*safe.height/height);
+            Commercial?.ApplyViewport(width,height,safe);
             if(background.sprite)
             {
                 roomScale=Mathf.Max(w/background.sprite.bounds.size.x,h/background.sprite.bounds.size.y);
@@ -338,6 +349,7 @@ namespace TidyRoom
         {
             UpdateServiceCallbacks();
             if(!Ready)return;
+            if(Commercial&&Commercial.BlocksInput)return;
             if(pendingInterstitial!=null)return;
             UpdateProfileInput();
             if(!modal && !home)CheckRoundCompletion();
@@ -412,6 +424,8 @@ namespace TidyRoom
         }
         public void Tap(Vector2 screen)
         {
+            if(Commercial&&Commercial.ConsumesPoint(screen))return;
+            Commercial?.PlayerAction();
             if(coinCollection)return;
             if(pendingInterstitial!=null)return;
             Vector2 point=roomCamera.ScreenToWorldPoint(screen);
@@ -519,7 +533,7 @@ namespace TidyRoom
                 ShowRoomToast("OneSlotLeftToast");
             }
             else if(state.tray.Count<state.trayCapacity-1)trayWarningShown=false;
-            RefreshHud();Persist();
+            RefreshHud();Commercial?.Collected(state.removed.Count>=pieces.Count);Persist();
             CheckRoundCompletion();
         }
         int BasketFor(int type)
@@ -622,6 +636,8 @@ namespace TidyRoom
         }
         public void ShowDialog(string name)
         {
+            if(name=="LevelWinDialog"&&Commercial){Commercial.RoomWon();return;}
+            if(IsFailure(name)&&Commercial)TidyCommercial.FacadeWithdraw.NotifyLuckyBoardUnplayable?.Invoke();
             touring=false;
             CloseDialog();
             var prefab=Resources.Load<GameObject>("Views/"+name);

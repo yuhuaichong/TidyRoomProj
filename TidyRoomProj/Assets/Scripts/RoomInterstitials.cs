@@ -55,6 +55,7 @@ namespace TidyRoom
         }
         void ShowLevelEndInterstitial(bool isWin,Action completed)
         {
+            if(Commercial){completed();return;}
             if(pendingInterstitial!=null)return;
             var provider=InterstitialProvider;
             var config=CampaignInterstitialConfigs.Find(item=>!string.IsNullOrEmpty(CampaignId) && item.CampaignIds!=null && item.CampaignIds.Contains(CampaignId))??

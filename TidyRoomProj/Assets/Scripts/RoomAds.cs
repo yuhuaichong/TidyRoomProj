@@ -7,7 +7,8 @@ namespace TidyRoom
     public enum AdPlacement
     {
         None=-1, DoubleCoinRewardedAd, LevelEndInterstitialAd, LivesRewardedAd,
-        EgoRewardedAd, SlotAddRewardedAd, ObjectiveAddRewardedAd, ObjectiveFillRewardedAd
+        EgoRewardedAd, SlotAddRewardedAd, ObjectiveAddRewardedAd, ObjectiveFillRewardedAd,
+        CommercialClaim,CommercialLuckyReward,CommercialOnly,CommercialOpenScreen,CommercialHint
     }
 
     public enum AdOutcome { Rewarded, Closed, Failed, Unavailable, Displayed }
@@ -63,6 +64,19 @@ namespace TidyRoom
             var progress=state;
             var originalDialog=modal;
             pendingAd=request;
+            if(Commercial)
+            {
+                Commercial.PlayerAction();
+                Commercial.Ads.Actively(placement.ToString(),()=>
+                {
+                    if(pendingAd!=request)return;pendingAd=null;
+                    if(state!=progress||modal!=originalDialog)return;
+                    if(placement==AdPlacement.EgoRewardedAd)RecordContinuationAd();
+                    reward();Persist();
+                },()=>{if(pendingAd==request){pendingAd=null;ShowAdStatus();}},()=>
+                {if(pendingAd==request){pendingAd=null;ShowFloatingMessage(RoomCatalog.Text("AD_UNABLE_TO_CLAIM_REWARD","无法领取奖励"));}});
+                return;
+            }
             bool displayed=false;
             Action<AdOutcome> complete=outcome=>serviceCallbacks.Enqueue(()=>
             {
