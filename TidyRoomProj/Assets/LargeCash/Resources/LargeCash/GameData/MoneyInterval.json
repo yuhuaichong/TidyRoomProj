@@ -1,0 +1,217 @@
+{
+  "source": "D:/UnityProj/_Project/AsWaterGameProj/DesignerConfigs/Datas/MoneyInterval.xlsx",
+  "sourceSha256": "ae061a73d1071d4c68fbe47e026467422a207a1661168fe7af3671e8aed91517",
+  "sheet": "Level",
+  "units": "USD",
+  "rows": [
+    {
+      "sn": 0,
+      "moneyMin": 270,
+      "moneyMax": 300,
+      "LSMin": 10,
+      "LSMax": 14,
+      "LRMin": 12,
+      "LRMax": 17,
+      "SEMin": 0.6,
+      "SEMax": 0.6
+    },
+    {
+      "sn": 1,
+      "moneyMin": 240,
+      "moneyMax": 270,
+      "LSMin": 8,
+      "LSMax": 10,
+      "LRMin": 10,
+      "LRMax": 14,
+      "SEMin": 0.6,
+      "SEMax": 0.6
+    },
+    {
+      "sn": 2,
+      "moneyMin": 220,
+      "moneyMax": 240,
+      "LSMin": 6,
+      "LSMax": 9,
+      "LRMin": 8,
+      "LRMax": 11,
+      "SEMin": 0.5,
+      "SEMax": 0.5
+    },
+    {
+      "sn": 3,
+      "moneyMin": 200,
+      "moneyMax": 220,
+      "LSMin": 6,
+      "LSMax": 8,
+      "LRMin": 8,
+      "LRMax": 10,
+      "SEMin": 0.4,
+      "SEMax": 0.4
+    },
+    {
+      "sn": 4,
+      "moneyMin": 180,
+      "moneyMax": 200,
+      "LSMin": 6,
+      "LSMax": 7,
+      "LRMin": 8,
+      "LRMax": 9,
+      "SEMin": 0.2,
+      "SEMax": 0.3
+    },
+    {
+      "sn": 5,
+      "moneyMin": 165,
+      "moneyMax": 180,
+      "LSMin": 2,
+      "LSMax": 5,
+      "LRMin": 4,
+      "LRMax": 7,
+      "SEMin": 0.2,
+      "SEMax": 0.2
+    },
+    {
+      "sn": 6,
+      "moneyMin": 150,
+      "moneyMax": 165,
+      "LSMin": 2,
+      "LSMax": 4,
+      "LRMin": 2,
+      "LRMax": 4,
+      "SEMin": 0.2,
+      "SEMax": 0.2
+    },
+    {
+      "sn": 7,
+      "moneyMin": 137,
+      "moneyMax": 150,
+      "LSMin": 1.5,
+      "LSMax": 2,
+      "LRMin": 1.5,
+      "LRMax": 2.5,
+      "SEMin": 0.1,
+      "SEMax": 0.2
+    },
+    {
+      "sn": 8,
+      "moneyMin": 125,
+      "moneyMax": 137,
+      "LSMin": 1,
+      "LSMax": 1.5,
+      "LRMin": 1.3,
+      "LRMax": 2,
+      "SEMin": 0.1,
+      "SEMax": 0.15
+    },
+    {
+      "sn": 9,
+      "moneyMin": 110,
+      "moneyMax": 125,
+      "LSMin": 0.8,
+      "LSMax": 1.2,
+      "LRMin": 1.2,
+      "LRMax": 1.6,
+      "SEMin": 0.1,
+      "SEMax": 0.15
+    },
+    {
+      "sn": 10,
+      "moneyMin": 95,
+      "moneyMax": 110,
+      "LSMin": 0.6,
+      "LSMax": 1,
+      "LRMin": 0.8,
+      "LRMax": 1.2,
+      "SEMin": 0.05,
+      "SEMax": 0.1
+    },
+    {
+      "sn": 11,
+      "moneyMin": 75,
+      "moneyMax": 95,
+      "LSMin": 0.6,
+      "LSMax": 0.8,
+      "LRMin": 0.8,
+      "LRMax": 0.9,
+      "SEMin": 0.05,
+      "SEMax": 0.1
+    },
+    {
+      "sn": 12,
+      "moneyMin": 60,
+      "moneyMax": 75,
+      "LSMin": 0.5,
+      "LSMax": 0.7,
+      "LRMin": 0.7,
+      "LRMax": 0.8,
+      "SEMin": 0.05,
+      "SEMax": 0.08
+    },
+    {
+      "sn": 13,
+      "moneyMin": 45,
+      "moneyMax": 60,
+      "LSMin": 0.4,
+      "LSMax": 0.6,
+      "LRMin": 0.6,
+      "LRMax": 0.7,
+      "SEMin": 0.04,
+      "SEMax": 0.06
+    },
+    {
+      "sn": 14,
+      "moneyMin": 35,
+      "moneyMax": 45,
+      "LSMin": 0.3,
+      "LSMax": 0.5,
+      "LRMin": 0.5,
+      "LRMax": 0.6,
+      "SEMin": 0.04,
+      "SEMax": 0.06
+    },
+    {
+      "sn": 15,
+      "moneyMin": 25,
+      "moneyMax": 35,
+      "LSMin": 0.3,
+      "LSMax": 0.4,
+      "LRMin": 0.4,
+      "LRMax": 0.5,
+      "SEMin": 0.03,
+      "SEMax": 0.04
+    },
+    {
+      "sn": 16,
+      "moneyMin": 11,
+      "moneyMax": 25,
+      "LSMin": 0.1,
+      "LSMax": 0.1,
+      "LRMin": 0.2,
+      "LRMax": 0.3,
+      "SEMin": 0.02,
+      "SEMax": 0.02
+    },
+    {
+      "sn": 17,
+      "moneyMin": 5,
+      "moneyMax": 11,
+      "LSMin": 0.11,
+      "LSMax": 0.12,
+      "LRMin": 0.11,
+      "LRMax": 0.13,
+      "SEMin": 0.01,
+      "SEMax": 0.01
+    },
+    {
+      "sn": 18,
+      "moneyMin": 0,
+      "moneyMax": 5,
+      "LSMin": 0.1,
+      "LSMax": 0.1,
+      "LRMin": 0.1,
+      "LRMax": 0.1,
+      "SEMin": 0.01,
+      "SEMax": 0.01
+    }
+  ]
+}

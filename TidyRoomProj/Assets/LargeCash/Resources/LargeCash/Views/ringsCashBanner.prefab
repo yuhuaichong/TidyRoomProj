@@ -1,0 +1,317 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1936586420006179722
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6792746332259728387}
+  - component: {fileID: 3228730682656754531}
+  m_Layer: 0
+  m_Name: ringsCashBanner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &6792746332259728387
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1936586420006179722}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8964583677410797478}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 750, y: 1334}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &3228730682656754531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1936586420006179722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsCashBanner.json
+  sourceObject: 1
+  components: "[\r\n  {\r\n    \"__type__\": \"355248LbfpUz6VOkuBPv4dY\",\r\n   
+    \"node\": {\r\n      \"__id__\": 1\r\n    }\r\n  }\r\n]"
+--- !u!1 &7965752352625441583
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3279062452086786258}
+  - component: {fileID: 4772391406569003545}
+  - component: {fileID: 6089979093722301218}
+  - component: {fileID: 3455769080049229982}
+  m_Layer: 0
+  m_Name: copy
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &3279062452086786258
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7965752352625441583}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8964583677410797478}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -31}
+  m_SizeDelta: {x: 702, y: 60}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &4772391406569003545
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7965752352625441583}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsCashBanner.json
+  sourceObject: 3
+  components: "[\r\n  {\r\n    \"__type__\": \"cc.Label\",\r\n    \"_string\": \"\u53EF\u63D0\u73B0
+    Rp5.000.000\",\r\n    \"_fontSize\": 34,\r\n    \"_lineHeight\": 42,\r\n    \"_isSystemFontUsed\":
+    false,\r\n    \"_N$horizontalAlign\": 1,\r\n    \"_N$verticalAlign\": 1,\r\n   
+    \"_N$overflow\": 2,\r\n    \"_materials\": [\r\n      {\r\n        \"__uuid__\":
+    \"eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432\"\r\n      }\r\n    ],\r\n    \"_N$file\":
+    {\r\n      \"__uuid__\": \"5dc4cf77-0f8c-4829-a42b-99004bb5a2bf\"\r\n    },\r\n   
+    \"node\": {\r\n      \"__id__\": 3\r\n    },\r\n    \"_N$string\": \"\u53EF\u63D0\u73B0
+    Rp5.000.000\"\r\n  }\r\n]"
+--- !u!222 &6089979093722301218
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7965752352625441583}
+  m_CullTransparentMesh: 1
+--- !u!114 &3455769080049229982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7965752352625441583}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.105882354, g: 0.23529412, b: 0.35686275, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: 41e8e28a5571f1aaa0d42ebbefa41dc1, type: 3}
+    m_FontSize: 34
+    m_FontStyle: 0
+    m_BestFit: 1
+    m_MinSize: 1
+    m_MaxSize: 34
+    m_Alignment: 4
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 1
+    m_VerticalOverflow: 1
+    m_LineSpacing: 1
+  m_Text: "\u53EF\u63D0\u73B0 Rp5.000.000"
+--- !u!1 &8199307068256649694
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3667245730778686045}
+  - component: {fileID: 5766118892694528570}
+  - component: {fileID: 4336600402016324996}
+  - component: {fileID: 2626954522189651902}
+  m_Layer: 0
+  m_Name: remaining
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &3667245730778686045
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8199307068256649694}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8964583677410797478}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 31}
+  m_SizeDelta: {x: 702, y: 60}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &5766118892694528570
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8199307068256649694}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsCashBanner.json
+  sourceObject: 4
+  components: "[\r\n  {\r\n    \"__type__\": \"cc.Label\",\r\n    \"_string\": \"\u518D\u8D5A
+    Rp150.000\",\r\n    \"_fontSize\": 36,\r\n    \"_lineHeight\": 44,\r\n    \"_isSystemFontUsed\":
+    false,\r\n    \"_N$horizontalAlign\": 1,\r\n    \"_N$verticalAlign\": 1,\r\n   
+    \"_N$overflow\": 2,\r\n    \"_materials\": [\r\n      {\r\n        \"__uuid__\":
+    \"eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432\"\r\n      }\r\n    ],\r\n    \"_N$file\":
+    {\r\n      \"__uuid__\": \"5dc4cf77-0f8c-4829-a42b-99004bb5a2bf\"\r\n    },\r\n   
+    \"node\": {\r\n      \"__id__\": 4\r\n    },\r\n    \"_N$string\": \"\u518D\u8D5A
+    Rp150.000\"\r\n  }\r\n]"
+--- !u!222 &4336600402016324996
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8199307068256649694}
+  m_CullTransparentMesh: 1
+--- !u!114 &2626954522189651902
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8199307068256649694}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.9490196, g: 0.46666667, b: 0.105882354, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: 41e8e28a5571f1aaa0d42ebbefa41dc1, type: 3}
+    m_FontSize: 36
+    m_FontStyle: 0
+    m_BestFit: 1
+    m_MinSize: 1
+    m_MaxSize: 36
+    m_Alignment: 4
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 1
+    m_VerticalOverflow: 1
+    m_LineSpacing: 1
+  m_Text: "\u518D\u8D5A Rp150.000"
+--- !u!1 &8962435407576240559
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8964583677410797478}
+  - component: {fileID: 5256539279501750343}
+  m_Layer: 0
+  m_Name: ribbon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &8964583677410797478
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8962435407576240559}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3279062452086786258}
+  - {fileID: 3667245730778686045}
+  m_Father: {fileID: 6792746332259728387}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 750, y: 156}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &5256539279501750343
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8962435407576240559}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsCashBanner.json
+  sourceObject: 2
+  components: "[\r\n  {\r\n    \"__type__\": \"cc.Graphics\",\r\n    \"_lineJoin\":
+    0,\r\n    \"_strokeColor\": {\r\n      \"__type__\": \"cc.Color\",\r\n      \"r\":
+    236,\r\n      \"g\": 179,\r\n      \"b\": 66,\r\n      \"a\": 255\r\n    },\r\n   
+    \"_fillColor\": {\r\n      \"__type__\": \"cc.Color\",\r\n      \"r\": 255,\r\n     
+    \"g\": 247,\r\n      \"b\": 225,\r\n      \"a\": 255\r\n    },\r\n    \"node\":
+    {\r\n      \"__id__\": 2\r\n    }\r\n  }\r\n]"

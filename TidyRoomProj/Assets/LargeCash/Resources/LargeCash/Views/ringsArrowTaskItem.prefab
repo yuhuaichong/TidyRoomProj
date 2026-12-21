@@ -1,0 +1,1272 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &39345811444264188
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3882950466467046119}
+  - component: {fileID: 4334674884460621731}
+  - component: {fileID: 5534032665644656007}
+  - component: {fileID: 672142825796907240}
+  m_Layer: 0
+  m_Name: progress_bg
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &3882950466467046119
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 39345811444264188}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3874570897355288339}
+  m_Father: {fileID: 2269196817372634382}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -26, y: -25}
+  m_SizeDelta: {x: 180, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &4334674884460621731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 39345811444264188}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
+  sourceObject: 7
+  components: "[\r\n  {\r\n    \"__type__\": \"cc.Sprite\",\r\n    \"_type\": 1,\r\n   
+    \"_sizeMode\": 0,\r\n    \"_isTrimmedMode\": false,\r\n    \"_materials\": [\r\n     
+    {\r\n        \"__uuid__\": \"eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432\"\r\n     
+    }\r\n    ],\r\n    \"_spriteFrame\": {\r\n      \"__uuid__\": \"16b22b09-6400-507c-8a6b-aa7575b86e40\"\r\n   
+    },\r\n    \"node\": {\r\n      \"__id__\": 7\r\n    }\r\n  },\r\n  {\r\n    \"__type__\":
+    \"cc.Widget\",\r\n    \"_enabled\": false,\r\n    \"_alignFlags\": 40,\r\n   
+    \"_left\": 10,\r\n    \"_right\": 20,\r\n    \"_originalWidth\": 292,\r\n   
+    \"node\": {\r\n      \"__id__\": 7\r\n    }\r\n  }\r\n]"
+--- !u!222 &5534032665644656007
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 39345811444264188}
+  m_CullTransparentMesh: 1
+--- !u!114 &672142825796907240
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 39345811444264188}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 9739069b296dbedc4b361e4590048207, type: 3}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!1 &648266239710253381
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7842864402646171010}
+  - component: {fileID: 368586178438813234}
+  - component: {fileID: 9073094574515901091}
+  - component: {fileID: 6422576636846836028}
+  m_Layer: 0
+  m_Name: img_item_clip
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &7842864402646171010
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 648266239710253381}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3747750113445505520}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 82}
+  m_SizeDelta: {x: 72, y: 44}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &368586178438813234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 648266239710253381}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
+  sourceObject: 14
+  components: "[\r\n  {\r\n    \"__type__\": \"cc.Sprite\",\r\n    \"_sizeMode\":
+    0,\r\n    \"_materials\": [\r\n      {\r\n        \"__uuid__\": \"eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432\"\r\n     
+    }\r\n    ],\r\n    \"_spriteFrame\": {\r\n      \"__uuid__\": \"4009426e-cb64-54bf-a6f7-620e94599d95\"\r\n   
+    },\r\n    \"node\": {\r\n      \"__id__\": 14\r\n    }\r\n  }\r\n]"
+--- !u!222 &9073094574515901091
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 648266239710253381}
+  m_CullTransparentMesh: 1
+--- !u!114 &6422576636846836028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 648266239710253381}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: ac297250a0dbbf25f33183f9ade9fdf4, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!1 &5327914895457905330
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3747750113445505520}
+  - component: {fileID: 7428283562761843873}
+  - component: {fileID: 621447276625706251}
+  - component: {fileID: 4227167516788059773}
+  - component: {fileID: 3623473694781069703}
+  m_Layer: 0
+  m_Name: ringsArrowTaskItem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &3747750113445505520
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5327914895457905330}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1423433680975058810}
+  - {fileID: 2269196817372634382}
+  - {fileID: 130937549170466589}
+  - {fileID: 7842864402646171010}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 616, y: 155}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &7428283562761843873
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5327914895457905330}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
+  sourceObject: 1
+  components: "[\r\n  {\r\n    \"__type__\": \"cc.Sprite\",\r\n    \"_sizeMode\":
+    0,\r\n    \"_isTrimmedMode\": false,\r\n    \"_materials\": [\r\n      {\r\n       
+    \"__uuid__\": \"eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432\"\r\n      }\r\n    ],\r\n   
+    \"_spriteFrame\": {\r\n      \"__uuid__\": \"efff04b6-21cd-5283-a218-e325d4697436\"\r\n   
+    },\r\n    \"node\": {\r\n      \"__id__\": 1\r\n    }\r\n  },\r\n  {\r\n    \"__type__\":
+    \"cc.Widget\",\r\n    \"_left\": 160,\r\n    \"_right\": 160,\r\n    \"_originalWidth\":
+    430,\r\n    \"node\": {\r\n      \"__id__\": 1\r\n    }\r\n  }\r\n]"
+--- !u!222 &621447276625706251
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5327914895457905330}
+  m_CullTransparentMesh: 1
+--- !u!114 &4227167516788059773
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5327914895457905330}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: c10fe7ca4f8eb548a574f046d8773196, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!114 &3623473694781069703
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5327914895457905330}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81018add4576a7e120f012cafc8e7a98, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceWidget
+  flags: 0
+  top: 0
+  bottom: 0
+  left: 160
+  right: 160
+  horizontalCenter: 0
+  verticalCenter: 0
+--- !u!1 &5708189572686900703
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4418741596066533030}
+  - component: {fileID: 39571440487430744}
+  - component: {fileID: 6686588667840614710}
+  - component: {fileID: 401505925073078098}
+  m_Layer: 0
+  m_Name: lbl_progress
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &4418741596066533030
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5708189572686900703}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2269196817372634382}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 76, y: -25}
+  m_SizeDelta: {x: 72, y: 32}
+  m_Pivot: {x: 0, y: 0.5}
+--- !u!114 &39571440487430744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5708189572686900703}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
+  sourceObject: 8
+  components: "[\r\n  {\r\n    \"__type__\": \"cc.Label\",\r\n    \"_string\": \"0/1\",\r\n   
+    \"_fontSize\": 26,\r\n    \"_lineHeight\": 31,\r\n    \"_enableWrapText\": false,\r\n   
+    \"_isSystemFontUsed\": false,\r\n    \"_N$verticalAlign\": 1,\r\n    \"_N$fontFamily\":
+    \"Yuanti SC\",\r\n    \"_N$overflow\": 2,\r\n    \"_materials\": [\r\n      {\r\n       
+    \"__uuid__\": \"eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432\"\r\n      }\r\n    ],\r\n   
+    \"_N$file\": {\r\n      \"__uuid__\": \"550ef790-218f-4b26-b7f0-110d07d60576\"\r\n   
+    },\r\n    \"node\": {\r\n      \"__id__\": 8\r\n    },\r\n    \"_N$string\":
+    \"0/1\"\r\n  },\r\n  {\r\n    \"__type__\": \"cc.LabelOutline\",\r\n    \"_enabled\":
+    false,\r\n    \"_width\": 2,\r\n    \"_color\": {\r\n      \"__type__\": \"cc.Color\",\r\n     
+    \"r\": 25,\r\n      \"g\": 41,\r\n      \"b\": 85,\r\n      \"a\": 255\r\n   
+    },\r\n    \"node\": {\r\n      \"__id__\": 8\r\n    }\r\n  },\r\n  {\r\n    \"__type__\":
+    \"cc.Widget\",\r\n    \"_enabled\": false,\r\n    \"_alignFlags\": 16,\r\n   
+    \"node\": {\r\n      \"__id__\": 8\r\n    }\r\n  }\r\n]"
+--- !u!222 &6686588667840614710
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5708189572686900703}
+  m_CullTransparentMesh: 1
+--- !u!114 &401505925073078098
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5708189572686900703}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.2627451, g: 0.34509805, b: 0.42352942, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: d962a87f65d9126011dd1229fe1a97f3, type: 3}
+    m_FontSize: 26
+    m_FontStyle: 0
+    m_BestFit: 1
+    m_MinSize: 1
+    m_MaxSize: 26
+    m_Alignment: 3
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 1
+    m_VerticalOverflow: 1
+    m_LineSpacing: 1
+  m_Text: 0/1
+--- !u!1 &6211044667482281268
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3731983606279190650}
+  - component: {fileID: 7002858956402387514}
+  - component: {fileID: 6516812945507197956}
+  - component: {fileID: 3787651938368916172}
+  m_Layer: 0
+  m_Name: lbl_desc
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &3731983606279190650
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6211044667482281268}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2269196817372634382}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -116, y: 30}
+  m_SizeDelta: {x: 270, y: 64}
+  m_Pivot: {x: 0, y: 0.5}
+--- !u!114 &7002858956402387514
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6211044667482281268}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
+  sourceObject: 10
+  components: "[\r\n  {\r\n    \"__type__\": \"cc.Label\",\r\n    \"_fontSize\":
+    30,\r\n    \"_lineHeight\": 35,\r\n    \"_isSystemFontUsed\": false,\r\n    \"_N$verticalAlign\":
+    1,\r\n    \"_N$fontFamily\": \"Yuanti SC\",\r\n    \"_N$overflow\": 2,\r\n   
+    \"_materials\": [\r\n      {\r\n        \"__uuid__\": \"eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432\"\r\n     
+    }\r\n    ],\r\n    \"_N$file\": {\r\n      \"__uuid__\": \"550ef790-218f-4b26-b7f0-110d07d60576\"\r\n   
+    },\r\n    \"node\": {\r\n      \"__id__\": 10\r\n    }\r\n  },\r\n  {\r\n   
+    \"__type__\": \"cc.Widget\",\r\n    \"_enabled\": false,\r\n    \"_alignFlags\":
+    40,\r\n    \"_left\": 10,\r\n    \"_right\": 10,\r\n    \"_originalWidth\": 300,\r\n   
+    \"node\": {\r\n      \"__id__\": 10\r\n    }\r\n  }\r\n]"
+--- !u!222 &6516812945507197956
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6211044667482281268}
+  m_CullTransparentMesh: 1
+--- !u!114 &3787651938368916172
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6211044667482281268}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.2627451, g: 0.34509805, b: 0.42352942, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: d962a87f65d9126011dd1229fe1a97f3, type: 3}
+    m_FontSize: 30
+    m_FontStyle: 0
+    m_BestFit: 1
+    m_MinSize: 1
+    m_MaxSize: 30
+    m_Alignment: 3
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 1
+    m_VerticalOverflow: 1
+    m_LineSpacing: 1
+  m_Text: 
+--- !u!1 &6705967987360067974
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7730155986988298900}
+  - component: {fileID: 2348448696474122480}
+  - component: {fileID: 5024501526228666613}
+  - component: {fileID: 9089543524787546785}
+  m_Layer: 0
+  m_Name: lbl_reward
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &7730155986988298900
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6705967987360067974}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1423433680975058810}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -39}
+  m_SizeDelta: {x: 126, y: 40}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2348448696474122480
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6705967987360067974}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
+  sourceObject: 6
+  components: "[\r\n  {\r\n    \"__type__\": \"cc.Label\",\r\n    \"_string\": \"Rp
+    0\",\r\n    \"_fontSize\": 28,\r\n    \"_lineHeight\": 34,\r\n    \"_enableWrapText\":
+    false,\r\n    \"_isSystemFontUsed\": false,\r\n    \"_N$horizontalAlign\": 1,\r\n   
+    \"_N$verticalAlign\": 1,\r\n    \"_N$fontFamily\": \"Yuanti SC\",\r\n    \"_N$overflow\":
+    2,\r\n    \"node\": {\r\n      \"__id__\": 6\r\n    },\r\n    \"_materials\":
+    [\r\n      {\r\n        \"__uuid__\": \"eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432\"\r\n     
+    }\r\n    ],\r\n    \"_N$file\": {\r\n      \"__uuid__\": \"5dc4cf77-0f8c-4829-a42b-99004bb5a2bf\"\r\n   
+    },\r\n    \"_N$string\": \"Rp 0\"\r\n  },\r\n  {\r\n    \"__type__\": \"cc.LabelOutline\",\r\n   
+    \"_enabled\": false,\r\n    \"_width\": 3,\r\n    \"_color\": {\r\n      \"__type__\":
+    \"cc.Color\",\r\n      \"r\": 25,\r\n      \"g\": 41,\r\n      \"b\": 85,\r\n     
+    \"a\": 255\r\n    },\r\n    \"node\": {\r\n      \"__id__\": 6\r\n    }\r\n 
+    },\r\n  {\r\n    \"__type__\": \"4a141e8d+ZCzb5NAK1+DwbK\",\r\n    \"useEmphasisFont\":
+    true,\r\n    \"emphasisFont\": {\r\n      \"__uuid__\": \"5dc4cf77-0f8c-4829-a42b-99004bb5a2bf\"\r\n   
+    },\r\n    \"fallbackFont\": {\r\n      \"__uuid__\": \"550ef790-218f-4b26-b7f0-110d07d60576\"\r\n   
+    },\r\n    \"targetLabel\": {\r\n      \"__id__\": 12\r\n    },\r\n    \"node\":
+    {\r\n      \"__id__\": 6\r\n    }\r\n  }\r\n]"
+--- !u!222 &5024501526228666613
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6705967987360067974}
+  m_CullTransparentMesh: 1
+--- !u!114 &9089543524787546785
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6705967987360067974}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.8509804, g: 0.2627451, b: 0.4862745, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: 41e8e28a5571f1aaa0d42ebbefa41dc1, type: 3}
+    m_FontSize: 28
+    m_FontStyle: 0
+    m_BestFit: 1
+    m_MinSize: 1
+    m_MaxSize: 28
+    m_Alignment: 4
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 1
+    m_VerticalOverflow: 1
+    m_LineSpacing: 1
+  m_Text: Rp 0
+--- !u!1 &7427145396658156033
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 130937549170466589}
+  - component: {fileID: 3015829149284938529}
+  - component: {fileID: 8233743725045543721}
+  - component: {fileID: 6112863803836079166}
+  - component: {fileID: 5835311003964532989}
+  - component: {fileID: 547638521518979444}
+  m_Layer: 0
+  m_Name: btn_claim
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &130937549170466589
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7427145396658156033}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1215618317545360349}
+  m_Father: {fileID: 3747750113445505520}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 219, y: -8}
+  m_SizeDelta: {x: 132, y: 66}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &3015829149284938529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7427145396658156033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
+  sourceObject: 4
+  components: "[\r\n  {\r\n    \"__type__\": \"cc.Sprite\",\r\n    \"_sizeMode\":
+    0,\r\n    \"_isTrimmedMode\": false,\r\n    \"_materials\": [\r\n      {\r\n       
+    \"__uuid__\": \"eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432\"\r\n      }\r\n    ],\r\n   
+    \"_spriteFrame\": {\r\n      \"__uuid__\": \"f89630cf-5cbf-5172-a722-fb306c9f36c5\"\r\n   
+    },\r\n    \"node\": {\r\n      \"__id__\": 4\r\n    }\r\n  },\r\n  {\r\n    \"__type__\":
+    \"cc.Button\",\r\n    \"zoomScale\": 1,\r\n    \"_N$enableAutoGrayEffect\": true,\r\n   
+    \"_normalMaterial\": {\r\n      \"__uuid__\": \"eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432\"\r\n   
+    },\r\n    \"node\": {\r\n      \"__id__\": 4\r\n    }\r\n  },\r\n  {\r\n    \"__type__\":
+    \"cc.Widget\",\r\n    \"_enabled\": false,\r\n    \"_alignFlags\": 2,\r\n   
+    \"_verticalCenter\": 10,\r\n    \"node\": {\r\n      \"__id__\": 4\r\n    }\r\n 
+    }\r\n]"
+--- !u!222 &8233743725045543721
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7427145396658156033}
+  m_CullTransparentMesh: 1
+--- !u!114 &6112863803836079166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7427145396658156033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 5092dd5422bf5bd81d56b2ca5e13e5f6, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!114 &5835311003964532989
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7427145396658156033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 6112863803836079166}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 547638521518979444}
+        m_TargetAssemblyTypeName: LargeCash.SourceButton, Assembly-CSharp
+        m_MethodName: Dispatch
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &547638521518979444
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7427145396658156033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c0cda03efa3294ab47ea8f92567b37a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceButton
+  handlers: []
+--- !u!1 &7720598095259071516
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2269196817372634382}
+  - component: {fileID: 5985171157353287325}
+  m_Layer: 0
+  m_Name: mid_content
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2269196817372634382
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7720598095259071516}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3731983606279190650}
+  - {fileID: 3882950466467046119}
+  - {fileID: 4418741596066533030}
+  m_Father: {fileID: 3747750113445505520}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -24, y: 0}
+  m_SizeDelta: {x: 310, y: 120}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &5985171157353287325
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7720598095259071516}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
+  sourceObject: 3
+  components: "[\r\n  {\r\n    \"__type__\": \"cc.Widget\",\r\n    \"_enabled\":
+    false,\r\n    \"_alignFlags\": 40,\r\n    \"_left\": 130,\r\n    \"_right\":
+    160,\r\n    \"_originalWidth\": 320,\r\n    \"node\": {\r\n      \"__id__\":
+    3\r\n    }\r\n  }\r\n]"
+--- !u!1 &7740124788238201450
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1423433680975058810}
+  - component: {fileID: 1952654514248083588}
+  - component: {fileID: 8782128773972793430}
+  - component: {fileID: 5363230756725735924}
+  m_Layer: 0
+  m_Name: left_reward
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1423433680975058810
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7740124788238201450}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4619432314557492057}
+  - {fileID: 7730155986988298900}
+  m_Father: {fileID: 3747750113445505520}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -225, y: 8}
+  m_SizeDelta: {x: 100, y: 118}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1952654514248083588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7740124788238201450}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
+  sourceObject: 2
+  components: "[\r\n  {\r\n    \"__type__\": \"cc.Widget\",\r\n    \"_enabled\":
+    false,\r\n    \"_alignFlags\": 10,\r\n    \"_left\": 18,\r\n    \"_bottom\":
+    17.5,\r\n    \"_verticalCenter\": 10,\r\n    \"node\": {\r\n      \"__id__\":
+    2\r\n    }\r\n  },\r\n  {\r\n    \"__type__\": \"cc.Sprite\",\r\n    \"_sizeMode\":
+    0,\r\n    \"_isTrimmedMode\": false,\r\n    \"_materials\": [\r\n      {\r\n       
+    \"__uuid__\": \"eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432\"\r\n      }\r\n    ],\r\n   
+    \"_spriteFrame\": {\r\n      \"__uuid__\": \"decf85dd-58db-51f7-be7b-44bf2507118c\"\r\n   
+    },\r\n    \"node\": {\r\n      \"__id__\": 2\r\n    }\r\n  }\r\n]"
+--- !u!222 &8782128773972793430
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7740124788238201450}
+  m_CullTransparentMesh: 1
+--- !u!114 &5363230756725735924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7740124788238201450}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: d71cc1bb715d8467abc8fc2f67f92de7, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!1 &7763645522647336661
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3874570897355288339}
+  - component: {fileID: 8240423572064856548}
+  - component: {fileID: 6853049849089840448}
+  - component: {fileID: 8615549675069584023}
+  m_Layer: 0
+  m_Name: progress_fill
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &3874570897355288339
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7763645522647336661}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3882950466467046119}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -90, y: 0}
+  m_SizeDelta: {x: 180, y: 20}
+  m_Pivot: {x: 0, y: 0.5}
+--- !u!114 &8240423572064856548
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7763645522647336661}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
+  sourceObject: 11
+  components: "[\r\n  {\r\n    \"__type__\": \"cc.Sprite\",\r\n    \"_type\": 1,\r\n   
+    \"_sizeMode\": 0,\r\n    \"_isTrimmedMode\": false,\r\n    \"_materials\": [\r\n     
+    {\r\n        \"__uuid__\": \"eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432\"\r\n     
+    }\r\n    ],\r\n    \"_spriteFrame\": {\r\n      \"__uuid__\": \"e97050b1-3cef-58c1-b25c-f9971189d00d\"\r\n   
+    },\r\n    \"node\": {\r\n      \"__id__\": 11\r\n    }\r\n  },\r\n  {\r\n   
+    \"__type__\": \"cc.Widget\",\r\n    \"_enabled\": false,\r\n    \"_alignFlags\":
+    8,\r\n    \"node\": {\r\n      \"__id__\": 11\r\n    }\r\n  }\r\n]"
+--- !u!222 &6853049849089840448
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7763645522647336661}
+  m_CullTransparentMesh: 1
+--- !u!114 &8615549675069584023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7763645522647336661}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 6aacc2df78e7e31f97198ac00b856d86, type: 3}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!1 &7948497814652743468
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4619432314557492057}
+  - component: {fileID: 475358280885920038}
+  - component: {fileID: 2130481948147625155}
+  - component: {fileID: 548943953162914713}
+  m_Layer: 0
+  m_Name: icon_reward
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &4619432314557492057
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7948497814652743468}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1423433680975058810}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 15}
+  m_SizeDelta: {x: 80, y: 80}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &475358280885920038
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7948497814652743468}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
+  sourceObject: 9
+  components: "[\r\n  {\r\n    \"__type__\": \"cc.Sprite\",\r\n    \"_sizeMode\":
+    0,\r\n    \"_isTrimmedMode\": false,\r\n    \"_materials\": [\r\n      {\r\n       
+    \"__uuid__\": \"eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432\"\r\n      }\r\n    ],\r\n   
+    \"_spriteFrame\": {\r\n      \"__uuid__\": \"f698f6da-b765-5b83-93fb-ba426ed89d9a\"\r\n   
+    },\r\n    \"node\": {\r\n      \"__id__\": 9\r\n    }\r\n  },\r\n  {\r\n    \"__type__\":
+    \"cc.Widget\",\r\n    \"_enabled\": false,\r\n    \"_alignFlags\": 18,\r\n   
+    \"node\": {\r\n      \"__id__\": 9\r\n    }\r\n  }\r\n]"
+--- !u!222 &2130481948147625155
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7948497814652743468}
+  m_CullTransparentMesh: 1
+--- !u!114 &548943953162914713
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7948497814652743468}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 073143c06ce3f4ee6f706e1629908f37, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!1 &9044564211184622711
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1215618317545360349}
+  - component: {fileID: 1664872259267500943}
+  - component: {fileID: 6864127137001152085}
+  - component: {fileID: 3443603076361097813}
+  m_Layer: 0
+  m_Name: lbl_btn
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1215618317545360349
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9044564211184622711}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 130937549170466589}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 108, y: 44}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1664872259267500943
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9044564211184622711}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
+  sourceObject: 5
+  components: "[\r\n  {\r\n    \"__type__\": \"cc.Label\",\r\n    \"_fontSize\":
+    24,\r\n    \"_lineHeight\": 29,\r\n    \"_enableWrapText\": false,\r\n    \"_isSystemFontUsed\":
+    false,\r\n    \"_N$horizontalAlign\": 1,\r\n    \"_N$verticalAlign\": 1,\r\n   
+    \"_N$fontFamily\": \"Yuanti SC\",\r\n    \"_N$overflow\": 2,\r\n    \"node\":
+    {\r\n      \"__id__\": 5\r\n    },\r\n    \"_materials\": [\r\n      {\r\n       
+    \"__uuid__\": \"eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432\"\r\n      }\r\n    ],\r\n   
+    \"_N$file\": {\r\n      \"__uuid__\": \"5dc4cf77-0f8c-4829-a42b-99004bb5a2bf\"\r\n   
+    }\r\n  },\r\n  {\r\n    \"__type__\": \"cc.LabelOutline\",\r\n    \"_enabled\":
+    false,\r\n    \"_width\": 2,\r\n    \"_color\": {\r\n      \"__type__\": \"cc.Color\",\r\n     
+    \"r\": 202,\r\n      \"g\": 72,\r\n      \"b\": 26,\r\n      \"a\": 255\r\n   
+    },\r\n    \"node\": {\r\n      \"__id__\": 5\r\n    }\r\n  },\r\n  {\r\n    \"__type__\":
+    \"cc.Widget\",\r\n    \"_enabled\": false,\r\n    \"_alignFlags\": 18,\r\n   
+    \"_verticalCenter\": 5,\r\n    \"node\": {\r\n      \"__id__\": 5\r\n    }\r\n 
+    },\r\n  {\r\n    \"__type__\": \"4a141e8d+ZCzb5NAK1+DwbK\",\r\n    \"useEmphasisFont\":
+    true,\r\n    \"emphasisFont\": {\r\n      \"__uuid__\": \"5dc4cf77-0f8c-4829-a42b-99004bb5a2bf\"\r\n   
+    },\r\n    \"fallbackFont\": {\r\n      \"__uuid__\": \"550ef790-218f-4b26-b7f0-110d07d60576\"\r\n   
+    },\r\n    \"targetLabel\": {\r\n      \"__id__\": 13\r\n    },\r\n    \"node\":
+    {\r\n      \"__id__\": 5\r\n    }\r\n  }\r\n]"
+--- !u!222 &6864127137001152085
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9044564211184622711}
+  m_CullTransparentMesh: 1
+--- !u!114 &3443603076361097813
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9044564211184622711}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: 41e8e28a5571f1aaa0d42ebbefa41dc1, type: 3}
+    m_FontSize: 24
+    m_FontStyle: 0
+    m_BestFit: 1
+    m_MinSize: 1
+    m_MaxSize: 24
+    m_Alignment: 4
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 1
+    m_VerticalOverflow: 1
+    m_LineSpacing: 1
+  m_Text: 

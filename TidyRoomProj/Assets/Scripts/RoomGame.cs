@@ -158,13 +158,13 @@ namespace TidyRoom
             bool startAtHome=state!=null && state.atHome;
             OpenLevel(number,state);
             if(startAtHome)ShowHome();
-            loading.SetActive(false);Destroy(loading);Ready=true;
+            loading.SetActive(false);Destroy(loading);Ready=true;InitializeCommercial();
         }
         void Persist()
         {
             if (useSave && state!=null) { PlayerPrefs.SetString(saveSlot,JsonUtility.ToJson(state)); PlayerPrefs.Save(); }
         }
-        void OnDestroy(){if(hintMaterial)Destroy(hintMaterial);}
+        void OnDestroy(){ShutdownCommercial();if(hintMaterial)Destroy(hintMaterial);}
         void OnApplicationPause(bool paused)
         {
             if(paused){ReleaseButtonPress();Persist();ScheduleLocalNotifications();}
@@ -274,6 +274,7 @@ namespace TidyRoom
                 roomScale=Mathf.Max(w/background.sprite.bounds.size.x,h/background.sprite.bounds.size.y);
                 ApplyPan();
             }
+            LayoutCommercialGameplay();
         }
         void FitModal(Vector2 center,float availableWidth,float availableHeight)
         {
@@ -338,6 +339,8 @@ namespace TidyRoom
         {
             UpdateServiceCallbacks();
             if(!Ready)return;
+            TickCommercial();
+            if(CommercialConsumesPointer(Input.mousePosition))return;
             if(pendingInterstitial!=null)return;
             UpdateProfileInput();
             if(!modal && !home)CheckRoundCompletion();
@@ -412,6 +415,7 @@ namespace TidyRoom
         }
         public void Tap(Vector2 screen)
         {
+            if(CommercialConsumesPointer(screen))return;
             if(coinCollection)return;
             if(pendingInterstitial!=null)return;
             Vector2 point=roomCamera.ScreenToWorldPoint(screen);
@@ -507,6 +511,7 @@ namespace TidyRoom
             PickFeedback(piece,basket>=0);
             HideHand();ClearHint();idleSeconds=0;state.started=true;
             piece.Removed=true;state.removed.Add(piece.Index);
+            CommercialPickup(piece);
             var destination=basket>=0 ? hud.Find($"Baskets/Basket{basket}/Root/ItemTarget") : hud.Find($"Tray/Slot{Mathf.Min(state.tray.Count,state.trayCapacity-1)}/Root/Icon");
             Sound(basket>=0?AudioClipType.ItemTapBasket:AudioClipType.ItemTapTray);
             if(basket>=0)ReserveBasket(basket);else state.tray.Add(piece.Index);
@@ -562,6 +567,7 @@ namespace TidyRoom
             }
             UpdateTimer(Mathf.CeilToInt(state.seconds));
             RefreshReserve();
+            LayoutCommercialGameplay();
         }
         void ClearHint()
         {
@@ -639,6 +645,7 @@ namespace TidyRoom
                     Persist();
                 }
                 SetupWin();
+                if(Commercial)CommercialWin();
             }
             if(name=="EnterNamePopUp" || name=="ChangeNameDialog")SetupNameEntry();
             if(name=="EditProfileDialog")SetupProfileEditing();

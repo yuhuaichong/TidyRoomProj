@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "source": "Original account read-only WithdrawInfo on 2026-12-15; original cached UserInfo independently confirms first tier",
+  "tiers": [
+    {
+      "money": 50000.0,
+      "levels_passed_limit": 25,
+      "sign_in_limit": 7,
+      "level_limit": 29,
+      "video_count_limit": 0,
+      "time": 0,
+      "widget": 3,
+      "id": "2",
+      "if_withdraw": 0
+    },
+    {
+      "money": 100000.0,
+      "levels_passed_limit": 30,
+      "sign_in_limit": 10,
+      "level_limit": 30,
+      "video_count_limit": 0,
+      "time": 0,
+      "widget": 3,
+      "id": "3",
+      "if_withdraw": 0
+    },
+    {
+      "money": 250000.0,
+      "levels_passed_limit": 35,
+      "sign_in_limit": 14,
+      "level_limit": 30,
+      "video_count_limit": 0,
+      "time": 0,
+      "widget": 1,
+      "id": "4",
+      "if_withdraw": 0
+    },
+    {
+      "money": 500000.0,
+      "levels_passed_limit": 40,
+      "sign_in_limit": 28,
+      "level_limit": 30,
+      "video_count_limit": 0,
+      "time": 0,
+      "widget": 1,
+      "id": "5",
+      "if_withdraw": 0
+    }
+  ]
+}

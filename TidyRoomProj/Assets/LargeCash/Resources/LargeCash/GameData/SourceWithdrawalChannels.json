@@ -1,0 +1,104 @@
+{
+  "channel_list": [
+    {
+      "channel": "uxPay",
+      "sub_channel": "uxPayPal",
+      "show_channel": "PayPal",
+      "need_field": [
+        {
+          "field_value": "account",
+          "field_value_translate": "Account",
+          "field_desc": "Please enter your account(e-mail)",
+          "fail_desc": "Please enter the correct account",
+          "show_list": null
+        },
+        {
+          "field_value": "payee_name",
+          "field_value_translate": "Name",
+          "field_desc": "Please enter your name",
+          "fail_desc": "Please enter the correct name",
+          "show_list": null
+        }
+      ],
+      "channel_pic": "https://us-ct-md-common.yeoai.com/confMiddleEnd/cp/paypal.png",
+      "tax_desc": "",
+      "min_amount": 1,
+      "tax_min_amount": 31
+    },
+    {
+      "channel": "simulationPay",
+      "sub_channel": "simulationPayCashApp",
+      "show_channel": "CashApp",
+      "need_field": [
+        {
+          "field_value": "account",
+          "field_value_translate": "Account",
+          "field_desc": "Please enter your account(e-mail)",
+          "fail_desc": "Please enter the correct account",
+          "show_list": null
+        },
+        {
+          "field_value": "payee_name",
+          "field_value_translate": "Name",
+          "field_desc": "Please enter your name",
+          "fail_desc": "Please enter the correct name",
+          "show_list": null
+        }
+      ],
+      "channel_pic": "https://us-ct-md-common.yeoai.com/confMiddleEnd/cp/us-cashapp.png",
+      "tax_desc": "",
+      "min_amount": 10000000,
+      "tax_min_amount": 0
+    },
+    {
+      "channel": "simulationPay",
+      "sub_channel": "simulationPayVenmo",
+      "show_channel": "Venmo",
+      "need_field": [
+        {
+          "field_value": "account",
+          "field_value_translate": "Account",
+          "field_desc": "Please enter your account(e-mail)",
+          "fail_desc": "Please enter the correct account",
+          "show_list": null
+        },
+        {
+          "field_value": "payee_name",
+          "field_value_translate": "Name",
+          "field_desc": "Please enter your name",
+          "fail_desc": "Please enter the correct name",
+          "show_list": null
+        }
+      ],
+      "channel_pic": "https://us-ct-md-common.yeoai.com/confMiddleEnd/cp/Venmo.png",
+      "tax_desc": "",
+      "min_amount": 10000000,
+      "tax_min_amount": 0
+    },
+    {
+      "channel": "simulationPay",
+      "sub_channel": "simulationPayZelle",
+      "show_channel": "Zelle",
+      "need_field": [
+        {
+          "field_value": "account",
+          "field_value_translate": "Account",
+          "field_desc": "Please enter your account(e-mail)",
+          "fail_desc": "Please enter the correct account",
+          "show_list": null
+        },
+        {
+          "field_value": "payee_name",
+          "field_value_translate": "Name",
+          "field_desc": "Please enter your name",
+          "fail_desc": "Please enter the correct name",
+          "show_list": null
+        }
+      ],
+      "channel_pic": "https://us-ct-md-common.yeoai.com/confMiddleEnd/cp/Zelle.png",
+      "tax_desc": "",
+      "min_amount": 10000000,
+      "tax_min_amount": 0
+    }
+  ]
+}
