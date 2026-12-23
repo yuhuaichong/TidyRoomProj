@@ -50,7 +50,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
   sourceObject: 7
   components: "[\r\n  {\r\n    \"__type__\": \"cc.Sprite\",\r\n    \"_type\": 1,\r\n   
@@ -148,7 +148,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
   sourceObject: 14
   components: "[\r\n  {\r\n    \"__type__\": \"cc.Sprite\",\r\n    \"_sizeMode\":
@@ -205,7 +205,8 @@ GameObject:
   - component: {fileID: 7428283562761843873}
   - component: {fileID: 621447276625706251}
   - component: {fileID: 4227167516788059773}
-  - component: {fileID: 3623473694781069703}
+  - component: {fileID: 8991436290728930568}
+  - component: {fileID: 5939285997278390602}
   m_Layer: 0
   m_Name: ringsArrowTaskItem
   m_TagString: Untagged
@@ -247,7 +248,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
   sourceObject: 1
   components: "[\r\n  {\r\n    \"__type__\": \"cc.Sprite\",\r\n    \"_sizeMode\":
@@ -295,7 +296,7 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &3623473694781069703
+--- !u!114 &8991436290728930568
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -304,16 +305,42 @@ MonoBehaviour:
   m_GameObject: {fileID: 5327914895457905330}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 81018add4576a7e120f012cafc8e7a98, type: 3}
+  m_Script: {fileID: 11500000, guid: 306cc8c2b49d7114eaa3623786fc2126, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceWidget
-  flags: 0
-  top: 0
-  bottom: 0
-  left: 160
-  right: 160
-  horizontalCenter: 0
-  verticalCenter: 0
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.LayoutElement
+  m_IgnoreLayout: 0
+  m_MinWidth: -1
+  m_MinHeight: -1
+  m_PreferredWidth: -1
+  m_PreferredHeight: 155
+  m_FlexibleWidth: -1
+  m_FlexibleHeight: -1
+  m_LayoutPriority: 1
+--- !u!114 &5939285997278390602
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5327914895457905330}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 905e057ab040a0b42bfad671350a974a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.TemplateInterfacePanel
+  nodes:
+  - {fileID: 3747750113445505520}
+  - {fileID: 1423433680975058810}
+  - {fileID: 4619432314557492057}
+  - {fileID: 7730155986988298900}
+  - {fileID: 2269196817372634382}
+  - {fileID: 3731983606279190650}
+  - {fileID: 3882950466467046119}
+  - {fileID: 3874570897355288339}
+  - {fileID: 4418741596066533030}
+  - {fileID: 130937549170466589}
+  - {fileID: 1215618317545360349}
+  - {fileID: 7842864402646171010}
 --- !u!1 &5708189572686900703
 GameObject:
   m_ObjectHideFlags: 0
@@ -363,7 +390,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
   sourceObject: 8
   components: "[\r\n  {\r\n    \"__type__\": \"cc.Label\",\r\n    \"_string\": \"0/1\",\r\n   
@@ -470,7 +497,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
   sourceObject: 10
   components: "[\r\n  {\r\n    \"__type__\": \"cc.Label\",\r\n    \"_fontSize\":
@@ -573,7 +600,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
   sourceObject: 6
   components: "[\r\n  {\r\n    \"__type__\": \"cc.Label\",\r\n    \"_string\": \"Rp
@@ -648,6 +675,7 @@ GameObject:
   - component: {fileID: 6112863803836079166}
   - component: {fileID: 5835311003964532989}
   - component: {fileID: 547638521518979444}
+  - component: {fileID: 4023195083235159329}
   m_Layer: 0
   m_Name: btn_claim
   m_TagString: Untagged
@@ -686,7 +714,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
   sourceObject: 4
   components: "[\r\n  {\r\n    \"__type__\": \"cc.Sprite\",\r\n    \"_sizeMode\":
@@ -783,8 +811,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 547638521518979444}
-        m_TargetAssemblyTypeName: LargeCash.SourceButton, Assembly-CSharp
-        m_MethodName: Dispatch
+        m_TargetAssemblyTypeName: LxHdCode.OriginControl, Assembly-CSharp
+        m_MethodName: DispatchEntry
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -805,8 +833,20 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6c0cda03efa3294ab47ea8f92567b37a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceButton
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginControl
   handlers: []
+--- !u!114 &4023195083235159329
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7427145396658156033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b44fe1a47762bdc43bf37695f3632a96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginTapSound
 --- !u!1 &7720598095259071516
 GameObject:
   m_ObjectHideFlags: 0
@@ -857,7 +897,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
   sourceObject: 3
   components: "[\r\n  {\r\n    \"__type__\": \"cc.Widget\",\r\n    \"_enabled\":
@@ -915,7 +955,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
   sourceObject: 2
   components: "[\r\n  {\r\n    \"__type__\": \"cc.Widget\",\r\n    \"_enabled\":
@@ -1013,7 +1053,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
   sourceObject: 11
   components: "[\r\n  {\r\n    \"__type__\": \"cc.Sprite\",\r\n    \"_type\": 1,\r\n   
@@ -1110,7 +1150,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
   sourceObject: 9
   components: "[\r\n  {\r\n    \"__type__\": \"cc.Sprite\",\r\n    \"_sizeMode\":
@@ -1207,7 +1247,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/ui/prefab/ringsArrowTaskItem.json
   sourceObject: 5
   components: "[\r\n  {\r\n    \"__type__\": \"cc.Label\",\r\n    \"_fontSize\":

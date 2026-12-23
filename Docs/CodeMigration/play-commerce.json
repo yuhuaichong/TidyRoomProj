@@ -1,0 +1,32 @@
+{
+  "unity": "6000.3.15f1",
+  "mode": "commerce",
+  "exitCode": 0,
+  "facts": [
+    "Cold resume does not repeat the accepted notice",
+    "First-run notice retains its authored view reference",
+    "Commerce host, service, ads, intro, cash feedback and authored canvases retain bindings",
+    "Commerce popup templates and local service state load",
+    "Authored control is bound and interactable: btn_change",
+    "The authored settings button opens its popup",
+    "Authored control is bound and interactable: btn_channel_0",
+    "Settings event callbacks still update the sound preference",
+    "Authored control is bound and interactable: btn_channel_0",
+    "An open commerce popup blocks board input",
+    "Authored control is bound and interactable: btn_set",
+    "The authored tasks button opens its popup",
+    "Task service callbacks populate the authored list",
+    "Authored control is bound and interactable: withdraw_btn",
+    "The authored wallet button opens its popup",
+    "The wallet receives valid local account and tier data",
+    "Normal gameplay still accepts a tile with commerce enabled",
+    "A gameplay elimination updates the independent commerce balance",
+    "Settlement callbacks open the authored first-stage reward popup",
+    "Authored control is bound and interactable: btn_claim_new",
+    "The first-stage claim credits its local reward",
+    "The renamed intro completes its wallet walkthrough and returns the settlement callback",
+    "Reward claiming clears the persisted pending settlement",
+    "Runtime prefab audit confirms authored fonts, static UI bindings and layout"
+  ],
+  "errors": []
+}

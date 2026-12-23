@@ -1,0 +1,13 @@
+{
+  "unity": "6000.3.15f1",
+  "target": "Android",
+  "assemblies": [
+    "Assembly-CSharp.dll",
+    "Unity.InternalAPIEngineBridge.004.dll",
+    "Unity.Notifications.Android.dll",
+    "Unity.Notifications.Unified.dll",
+    "Unity.TextMeshPro.dll",
+    "UnityEngine.UI.dll"
+  ],
+  "success": true
+}

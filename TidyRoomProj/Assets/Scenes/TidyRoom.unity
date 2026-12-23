@@ -239,7 +239,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2acbadf3e7740bf42adebf8b2d0f86b8, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TidyRoom.RoomGame
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.ChamberSession
   roomCamera: {fileID: 979405090}
   levelView: {fileID: 1660728972}
   initialLevel: 1

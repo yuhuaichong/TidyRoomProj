@@ -1,0 +1,15 @@
+The sender uses the original POST endpoint and Bearer header.
+Original descriptors round-trip the envelope, Any payload, response and backend time.
+A command without retry handling sends only one failed request.
+An explicitly retryable request can recover from a transport failure.
+Unauthorized responses produce a distinct session failure.
+A rejected session clears the old bearer token.
+A mismatched Any response type is rejected.
+Caller cancellation prevents sending the request.
+The purchase verifier accepts the original server response.
+Purchase verification uses the original product, transaction, price and currency fields.
+A session becomes ready only after login, requested synchronization and the login handshake.
+The original level threshold, first-interstitial exception and strict 200-second interval are preserved.
+Win/lose configuration and purchased no-ad entitlement govern interstitial eligibility.
+Continuation configuration enforces the original level, daily limit and per-room failure count.
+Continuation coin eligibility honors both inclusive account-balance bounds.

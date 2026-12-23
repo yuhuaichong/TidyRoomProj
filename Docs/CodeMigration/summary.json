@@ -1,0 +1,123 @@
+{
+  "utc": "2026-12-23T14:52:50.127165+00:00",
+  "unity": "6000.3.15f1",
+  "status": "passed",
+  "coverage": {
+    "sourceFiles": 183,
+    "changedSourceFiles": 183,
+    "sourceFileCoveragePercent": 100.0,
+    "scriptMetaFilesPreserved": 183,
+    "thirdPartyAndNativePluginFilesUnchanged": 8,
+    "configFilesUnchanged": 231,
+    "assetsWithOnlyTypeOrEventMetadataChanges": 50,
+    "declaredSymbols": 12016,
+    "renamedSymbols": 9924,
+    "allDeclaredSymbolCoveragePercent": 82.5899,
+    "handwrittenDeclaredSymbolsIncludingEditorTools": 7690,
+    "handwrittenRenamedSymbolsIncludingEditorTools": 6930,
+    "handwrittenSymbolCoveragePercent": 90.117,
+    "eligibleSymbolCoveragePercent": 100.0,
+    "protectedSymbols": {
+      "Serialized/JSON/config field; preserve persisted data and inspector bindings": 650,
+      "External virtual contract": 349,
+      "Unity lifecycle callback": 78,
+      "External interface contract": 1002,
+      "Enum names consumed by existing external JSON strings": 11,
+      "Native bridge or preserved entry point": 2
+    },
+    "symbolCountsByKind": {
+      "NamedType": {
+        "total": 345,
+        "renamed": 345
+      },
+      "Property": {
+        "total": 868,
+        "renamed": 757
+      },
+      "Method": {
+        "total": 2481,
+        "renamed": 1161
+      },
+      "Parameter": {
+        "total": 2620,
+        "renamed": 2620
+      },
+      "Local": {
+        "total": 3328,
+        "renamed": 3328
+      },
+      "Field": {
+        "total": 2365,
+        "renamed": 1704
+      },
+      "TypeParameter": {
+        "total": 5,
+        "renamed": 5
+      },
+      "Event": {
+        "total": 4,
+        "renamed": 4
+      }
+    },
+    "issues": []
+  },
+  "references": {
+    "prefabs": 124,
+    "scenes": 1,
+    "components": 9950,
+    "bindings": 75766,
+    "changedOrLostBindings": 0,
+    "protocolMessagesWithMatchingWireAndJson": 111
+  },
+  "unityChecks": [
+    {
+      "seconds": 19.19,
+      "check": "references",
+      "log": "E:\\LxHdProj\\TidyRoom\\Analysis\\CodeMigration\\unity-final-references.log",
+      "exitCode": 0
+    },
+    {
+      "seconds": 26.21,
+      "check": "android",
+      "log": "E:\\LxHdProj\\TidyRoom\\Analysis\\CodeMigration\\unity-final-android.log",
+      "exitCode": 0
+    },
+    {
+      "seconds": 27.37,
+      "check": "core",
+      "log": "E:\\LxHdProj\\TidyRoom\\Analysis\\CodeMigration\\unity-final-core.log",
+      "exitCode": 0
+    },
+    {
+      "seconds": 16.78,
+      "check": "resume",
+      "log": "E:\\LxHdProj\\TidyRoom\\Analysis\\CodeMigration\\unity-final-resume.log",
+      "exitCode": 0
+    },
+    {
+      "seconds": 14.62,
+      "check": "protocol",
+      "log": "E:\\LxHdProj\\TidyRoom\\Analysis\\CodeMigration\\unity-final-protocol.log",
+      "exitCode": 0
+    },
+    {
+      "seconds": 27.45,
+      "check": "commerce",
+      "log": "E:\\LxHdProj\\TidyRoom\\Analysis\\CodeMigration\\unity-final-commerce.log",
+      "exitCode": 0
+    }
+  ],
+  "androidPlayerAssemblies": 6,
+  "editorReview": {
+    "recordedUtc": "2026-12-23T14:50:55.9772805+00:00",
+    "unityVersion": "6000.3.15f1",
+    "projectPath": "E:\\LxHdProj\\TidyRoom\\TidyRoomProj",
+    "activeScene": "Assets/Scenes/TidyRoom.unity",
+    "isPlaying": false,
+    "isCompiling": false,
+    "consoleCountsAvailable": true,
+    "consoleErrors": 0,
+    "consoleWarnings": 1,
+    "consoleMessages": 0
+  }
+}

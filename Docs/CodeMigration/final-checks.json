@@ -1,0 +1,38 @@
+[
+  {
+    "seconds": 19.19,
+    "check": "references",
+    "log": "E:\\LxHdProj\\TidyRoom\\Analysis\\CodeMigration\\unity-final-references.log",
+    "exitCode": 0
+  },
+  {
+    "seconds": 26.21,
+    "check": "android",
+    "log": "E:\\LxHdProj\\TidyRoom\\Analysis\\CodeMigration\\unity-final-android.log",
+    "exitCode": 0
+  },
+  {
+    "seconds": 27.37,
+    "check": "core",
+    "log": "E:\\LxHdProj\\TidyRoom\\Analysis\\CodeMigration\\unity-final-core.log",
+    "exitCode": 0
+  },
+  {
+    "seconds": 16.78,
+    "check": "resume",
+    "log": "E:\\LxHdProj\\TidyRoom\\Analysis\\CodeMigration\\unity-final-resume.log",
+    "exitCode": 0
+  },
+  {
+    "seconds": 14.62,
+    "check": "protocol",
+    "log": "E:\\LxHdProj\\TidyRoom\\Analysis\\CodeMigration\\unity-final-protocol.log",
+    "exitCode": 0
+  },
+  {
+    "seconds": 27.45,
+    "check": "commerce",
+    "log": "E:\\LxHdProj\\TidyRoom\\Analysis\\CodeMigration\\unity-final-commerce.log",
+    "exitCode": 0
+  }
+]

@@ -57,7 +57,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bb1af0fd195d27c9758786affc95dead, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.WaitingSpinnerGraphic
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.PendingRotatorDrawing
   m_Material: {fileID: 0}
   m_Color: {r: 0.9372549, g: 0.87058824, b: 0.7490196, a: 1}
   m_RaycastTarget: 0
@@ -118,7 +118,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/cocos-module-common/prefab/ringsWaitingUI.json
   sourceObject: 3
   components: "[\r\n  {\r\n    \"__type__\": \"cc.Label\",\r\n    \"_string\": \"Loading...\",\r\n   
@@ -221,7 +221,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/cocos-module-common/prefab/ringsWaitingUI.json
   sourceObject: 5
   components: '[]'
@@ -244,7 +244,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9934dcd2c8fa6ceb3eb71e7694f06db0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.RoundedPanelGraphic
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.CurvedPaneDrawing
   m_Material: {fileID: 0}
   m_Color: {r: 0.9098039, g: 0.8117647, b: 0.65882355, a: 1}
   m_RaycastTarget: 0
@@ -264,12 +264,12 @@ GameObject:
   m_Component:
   - component: {fileID: 2495344612712949490}
   - component: {fileID: 6480657807651060583}
-  - component: {fileID: 871699079909479926}
   - component: {fileID: 9195459063209457115}
   - component: {fileID: 3080639304535159851}
   - component: {fileID: 4234284904269318401}
   - component: {fileID: 262321588402673067}
   - component: {fileID: 7409909004359977120}
+  - component: {fileID: 4382144622284638013}
   m_Layer: 0
   m_Name: WaitingOverlay
   m_TagString: Untagged
@@ -310,7 +310,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/cocos-module-common/prefab/ringsWaitingUI.json
   sourceObject: 1
   components: "[\r\n  {\r\n    \"__type__\": \"cc.Widget\",\r\n    \"_alignFlags\":
@@ -318,25 +318,6 @@ MonoBehaviour:
     \"__type__\": \"cc.BlockInputEvents\",\r\n    \"node\": {\r\n      \"__id__\":
     1\r\n    }\r\n  },\r\n  {\r\n    \"__type__\": \"3e8f8gytxZM85EaAql46weC\",\r\n   
     \"node\": {\r\n      \"__id__\": 1\r\n    }\r\n  }\r\n]"
---- !u!114 &871699079909479926
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7555977278473770375}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 81018add4576a7e120f012cafc8e7a98, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceWidget
-  flags: 45
-  top: 0
-  bottom: 0
-  left: 0
-  right: 0
-  horizontalCenter: 0
-  verticalCenter: 0
 --- !u!222 &9195459063209457115
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -426,8 +407,28 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8f92cc2b00120824f19c4c266eace94b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.WaitingOverlay
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.PendingLayer
   spinner: {fileID: 7575785903431990552}
+--- !u!114 &4382144622284638013
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7555977278473770375}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 905e057ab040a0b42bfad671350a974a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.TemplateInterfacePanel
+  nodes:
+  - {fileID: 2495344612712949490}
+  - {fileID: 3574557876152349352}
+  - {fileID: 6992258704761019189}
+  - {fileID: 782645208980584647}
+  - {fileID: 1177035921032541187}
+  - {fileID: 7575785903431990552}
+  - {fileID: 7635770867601452414}
 --- !u!1 &7661879381412733482
 GameObject:
   m_ObjectHideFlags: 0
@@ -484,7 +485,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bb1af0fd195d27c9758786affc95dead, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.WaitingSpinnerGraphic
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.PendingRotatorDrawing
   m_Material: {fileID: 0}
   m_Color: {r: 0.8666667, g: 0.57254905, b: 0.21960784, a: 1}
   m_RaycastTarget: 0
@@ -552,7 +553,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9934dcd2c8fa6ceb3eb71e7694f06db0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.RoundedPanelGraphic
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.CurvedPaneDrawing
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 0.972549, b: 0.9137255, a: 1}
   m_RaycastTarget: 0
@@ -613,7 +614,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c7c2a0fcd3f22e50761edae7ce30dd6, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.SourceIdentity
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.OriginSignature
   sourceAsset: Assets/SourceData/cocos-module-common/prefab/ringsWaitingUI.json
   sourceObject: 2
   components: "[\r\n  {\r\n    \"__type__\": \"cc.Sprite\",\r\n    \"_sizeMode\":
@@ -683,4 +684,4 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d34006ed03dbb1589cd78d0952f5e2fa, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LargeCash.ScreenBackdrop
+  m_EditorClassIdentifier: Assembly-CSharp::LxHdCode.DisplayBackground

@@ -1,0 +1,10 @@
+{
+  "unity": "6000.3.15f1",
+  "mode": "resume",
+  "exitCode": 0,
+  "facts": [
+    "A fresh Unity process resumes the saved stage and one collected tile",
+    "Cold resume preserves camera and scene bindings"
+  ],
+  "errors": []
+}

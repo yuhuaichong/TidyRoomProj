@@ -1,0 +1,59 @@
+{
+  "sourceFiles": 183,
+  "changedSourceFiles": 183,
+  "sourceFileCoveragePercent": 100.0,
+  "scriptMetaFilesPreserved": 183,
+  "thirdPartyAndNativePluginFilesUnchanged": 8,
+  "configFilesUnchanged": 231,
+  "assetsWithOnlyTypeOrEventMetadataChanges": 50,
+  "declaredSymbols": 12016,
+  "renamedSymbols": 9924,
+  "allDeclaredSymbolCoveragePercent": 82.5899,
+  "handwrittenDeclaredSymbolsIncludingEditorTools": 7690,
+  "handwrittenRenamedSymbolsIncludingEditorTools": 6930,
+  "handwrittenSymbolCoveragePercent": 90.117,
+  "eligibleSymbolCoveragePercent": 100.0,
+  "protectedSymbols": {
+    "Serialized/JSON/config field; preserve persisted data and inspector bindings": 650,
+    "External virtual contract": 349,
+    "Unity lifecycle callback": 78,
+    "External interface contract": 1002,
+    "Enum names consumed by existing external JSON strings": 11,
+    "Native bridge or preserved entry point": 2
+  },
+  "symbolCountsByKind": {
+    "NamedType": {
+      "total": 345,
+      "renamed": 345
+    },
+    "Property": {
+      "total": 868,
+      "renamed": 757
+    },
+    "Method": {
+      "total": 2481,
+      "renamed": 1161
+    },
+    "Parameter": {
+      "total": 2620,
+      "renamed": 2620
+    },
+    "Local": {
+      "total": 3328,
+      "renamed": 3328
+    },
+    "Field": {
+      "total": 2365,
+      "renamed": 1704
+    },
+    "TypeParameter": {
+      "total": 5,
+      "renamed": 5
+    },
+    "Event": {
+      "total": 4,
+      "renamed": 4
+    }
+  },
+  "issues": []
+}

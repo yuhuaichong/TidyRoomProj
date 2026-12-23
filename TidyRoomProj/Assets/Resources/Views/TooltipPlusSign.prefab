@@ -2,14 +2,16 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!1 &1709254077376921
 GameObject:
-  serializedVersion: 6
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
   m_Component:
   - component: {fileID: 224730242686860875}
   - component: {fileID: 114618682377417806}
+  - component: {fileID: 3821786860405573603}
+  - component: {fileID: 8943419092961771292}
   m_Layer: 5
   m_Name: TooltipPlusSign
   m_TagString: Untagged
@@ -19,7 +21,6 @@ GameObject:
   m_IsActive: 1
 --- !u!224 &224730242686860875
 RectTransform:
-  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -49,26 +50,183 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f9067f42799f730d99648880dd32afb5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  caption: "+"
+  caption: +
+  styleKey: Bango Pro SDF - Orange Outline Bold
   size: 4
-  tint: {r: 1, g: 1, b: 1, a: 1}
-  layerId: -1767720817
-  order: 20
-  face: {r: 0.9764706, g: 0.9597311, b: 0.9178824, a: 1}
-  edge: {r: 0.59599996, g: 0.20793037, b: 0.11383598, a: 1}
   width: 0.22
   dilate: 0.09
-  horizontal: 2
-  vertical: 512
-  margin: {x: 0, y: 0, z: 0, w: 0}
-  autoSize: 1
   minSize: 0
   maxSize: 4
-  styleKey: "Bango Pro SDF - Orange Outline Bold"
-  underlay: 1
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  face: {r: 0.9764706, g: 0.9597311, b: 0.9178824, a: 1}
+  edge: {r: 0.59599996, g: 0.20793037, b: 0.11383598, a: 1}
   underColor: {r: 0.433, g: 0.15172148, b: 0.08227, a: 1}
+  vertexGradient: 0
+  curved: 0
+  curveAngle: 0
+  curveRadius: 0
+  gradientTopLeft: {r: 1, g: 1, b: 1, a: 1}
+  gradientTopRight: {r: 1, g: 1, b: 1, a: 1}
+  gradientBottomLeft: {r: 1, g: 1, b: 1, a: 1}
+  gradientBottomRight: {r: 1, g: 1, b: 1, a: 1}
+  layerId: -1767720817
+  order: 20
+  horizontal: 2
+  vertical: 512
+  fontStyle: 0
+  autoSize: 1
+  underlay: 1
   underOffsetX: 0
   underOffsetY: -1
   underDilate: 0.96
   underSoftness: 0
-  fontStyle: 0
+  margin: {x: 0, y: 0, z: 0, w: 0}
+  label: {fileID: 8943419092961771292}
+  bakedLatinFont: {fileID: 11400000, guid: 821d0a429fcf630449f4331b9e2db92c, type: 2}
+  bakedChineseFont: {fileID: 11400000, guid: 93ad5de24867b114f9920a241b9e9587, type: 2}
+  bakedLatinStyle: {fileID: 2100000, guid: 68549981261a99043bf2ca9198e3fcfc, type: 2}
+  bakedChineseStyle: {fileID: 2100000, guid: bace32436534e8349abab07a757493f4, type: 2}
+--- !u!23 &3821786860405573603
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 68549981261a99043bf2ca9198e3fcfc, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: -1767720817
+  m_SortingLayer: 2
+  m_SortingOrder: 20
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &8943419092961771292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9541d86e2fd84c1d9990edf0852d74ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshPro
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: +
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 821d0a429fcf630449f4331b9e2db92c, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: 68549981261a99043bf2ca9198e3fcfc, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: 0
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 4
+  m_fontSizeBase: 4
+  m_fontWeight: 400
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 0.1
+  m_fontSizeMax: 4
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 0
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 0
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  _SortingLayer: 0
+  _SortingLayerID: -1767720817
+  _SortingOrder: 20
+  m_hasFontAssetChanged: 0
+  m_renderer: {fileID: 3821786860405573603}
+  m_maskType: 0
